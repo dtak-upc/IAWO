@@ -1,0 +1,34 @@
+{
+  "RandomTreesEmbedding": {
+    "inputs": [
+      {
+        "feature_properties": [
+          "isNumericDatatypePropertyShape",
+          "noMissingValuesPropertyShape"
+        ],
+        "label_properties": [],
+        "dataset_properties": [
+          "isTabularDatasetShape",
+          "minOneComponentPropertyShape"
+        ]
+      }
+    ],
+    "data_outputs": [
+      {
+        "feature_properties": [
+          "isBinaryDatatypePropertyShape",
+          "noMissingValuesPropertyShape"
+        ],
+        "label_properties": [],
+        "dataset_properties": [
+          "isArrayShape",
+          "minOneComponentPropertyShape",
+          "hasIncreasedDimensionality"
+        ]
+      }
+    ],
+    "model_output": {
+      "model_type": "TransformationModel"
+    }
+  }
+}

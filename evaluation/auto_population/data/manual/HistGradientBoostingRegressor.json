@@ -1,0 +1,36 @@
+{
+    "HistGradientBoostingRegressor": {
+        "inputs": [
+            {
+                "feature_properties": [
+                    "cb:isNumericDatatypePropertyShape"
+                ],
+                "label_properties": [
+                    "cb:isNumericDatatypePropertyShape",
+                    "cb:noMissingValuesPropertyShape"
+                ],
+                "dataset_properties": [
+                    "cb:isTabularDatasetShape",
+                    "cb:minOneComponentPropertyShape",
+                    "cb:exactlyOneLabelPropertyShape"
+                ]
+            }
+        ],
+        "data_outputs": [
+            {
+                "feature_properties": [],
+                "label_properties": [
+                    "cb:isNumericDatatypePropertyShape",
+                    "cb:noMissingValuesPropertyShape"
+                ],
+                "dataset_properties": [
+                    "cb:isTabularDatasetShape",
+                    "cb:exactlyOneLabelPropertyShape"
+                ]
+            }
+        ],
+        "model_output": {
+            "model_type": "HistGradientBoostingRegressorModel"
+        }
+    }
+}

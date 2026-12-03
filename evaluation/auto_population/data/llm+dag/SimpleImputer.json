@@ -1,0 +1,33 @@
+{
+  "SimpleImputer": {
+    "inputs": [
+      {
+        "feature_properties": [
+          "isCategoricalOrNumericPropertyShape",
+          "containsMissingPropertyShape"
+        ],
+        "label_properties": [],
+        "dataset_properties": [
+          "isTabularDatasetShape",
+          "minOneComponentPropertyShape"
+        ]
+      }
+    ],
+    "data_outputs": [
+      {
+        "feature_properties": [
+          "isCategoricalOrNumericPropertyShape",
+          "noMissingValuesPropertyShape"
+        ],
+        "label_properties": [],
+        "dataset_properties": [
+          "isArrayShape",
+          "minOneComponentPropertyShape"
+        ]
+      }
+    ],
+    "model_output": {
+      "model_type": "TransformationModel"
+    }
+  }
+}

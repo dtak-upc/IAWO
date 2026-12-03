@@ -1,0 +1,33 @@
+{
+  "MiniBatchKMeans": {
+    "inputs": [
+      {
+        "feature_properties": [
+          "isNumericDatatypePropertyShape",
+          "noMissingValuesPropertyShape",
+          "isScaledPropertyShape"
+        ],
+        "label_properties": [],
+        "dataset_properties": [
+          "isTabularDatasetShape",
+          "minOneComponentPropertyShape"
+        ]
+      }
+    ],
+    "data_outputs": [
+      {
+        "feature_properties": [],
+        "label_properties": [
+          "isIntegerDatatypePropertyShape",
+          "noMissingValuesPropertyShape"
+        ],
+        "dataset_properties": [
+          "isArrayShape"
+        ]
+      }
+    ],
+    "model_output": {
+      "model_type": "ClusteringModel"
+    }
+  }
+}

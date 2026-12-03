@@ -1,0 +1,33 @@
+{
+  "LabelBinarizer": {
+    "inputs": [
+      {
+        "feature_properties": [],
+        "label_properties": [
+          "isCategoricalOrNumericPropertyShape",
+          "noMissingValuesPropertyShape"
+        ],
+        "dataset_properties": [
+          "isArrayShape",
+          "minOneComponentPropertyShape"
+        ]
+      }
+    ],
+    "data_outputs": [
+      {
+        "feature_properties": [],
+        "label_properties": [
+          "isBinaryDatatypePropertyShape",
+          "noMissingValuesPropertyShape"
+        ],
+        "dataset_properties": [
+          "isArrayShape",
+          "minOneComponentPropertyShape"
+        ]
+      }
+    ],
+    "model_output": {
+      "model_type": "TransformationModel"
+    }
+  }
+}

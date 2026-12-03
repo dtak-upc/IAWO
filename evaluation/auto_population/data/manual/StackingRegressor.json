@@ -1,0 +1,33 @@
+{
+    "StackingRegressor": {
+        "inputs": [
+            {
+                "feature_properties": [],
+                "label_properties": [],
+                "dataset_properties": [
+                    "cb:isTabularDatasetShape",
+                    "cb:minOneComponentPropertyShape",
+                    "cb:minOneLabelPropertyShape"
+                ]
+            }
+        ],
+        "model_input": {
+            "model_type": "RegressorModelList"
+        },
+        "data_outputs": [
+            {
+                "feature_properties": [],
+                "label_properties": [
+                    "cb:isNumericalPropertyShape"
+                ],
+                "dataset_properties": [
+                    "cb:isTabularDatasetShape",
+                    "cb:minOneLabelPropertyShape"
+                ]
+            }
+        ],
+        "model_output": {
+            "model_type": "StackingRegressorModel"
+        }
+    }
+}

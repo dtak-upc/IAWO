@@ -1,0 +1,34 @@
+{
+  "TfidfTransformer": {
+    "inputs": [
+      {
+        "feature_properties": [
+          "isNumericDatatypePropertyShape",
+          "noMissingValuesPropertyShape"
+        ],
+        "label_properties": [],
+        "dataset_properties": [
+          "isArrayShape",
+          "minOneComponentPropertyShape"
+        ]
+      }
+    ],
+    "data_outputs": [
+      {
+        "feature_properties": [
+          "isNumericDatatypePropertyShape",
+          "isContinuousPropertyShape",
+          "noMissingValuesPropertyShape"
+        ],
+        "label_properties": [],
+        "dataset_properties": [
+          "isArrayShape",
+          "minOneComponentPropertyShape"
+        ]
+      }
+    ],
+    "model_output": {
+      "model_type": "TransformationModel"
+    }
+  }
+}

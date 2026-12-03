@@ -1,0 +1,32 @@
+{
+    "QuantileTransformer": {
+        "inputs": [
+            {
+                "feature_properties": [
+                    "cb:isNumericDatatypePropertyShape"
+                ],
+                "label_properties": [],
+                "dataset_properties": [
+                    "cb:isTabularDatasetShape",
+                    "cb:minOneComponentPropertyShape"
+                ]
+            }
+        ],
+        "data_outputs": [
+            {
+                "feature_properties": [
+                    "cb:isScaledPropertyShape",
+                    "cb:isNumericDatatypePropertyShape"
+                ],
+                "label_properties": [],
+                "dataset_properties": [
+                    "cb:isTabularDatasetShape",
+                    "cb:minOneComponentPropertyShape"
+                ]
+            }
+        ],
+        "model_output": {
+            "model_type": "TransformerModel"
+        }
+    }
+}

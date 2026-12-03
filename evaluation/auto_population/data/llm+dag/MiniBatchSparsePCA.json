@@ -1,0 +1,37 @@
+{
+  "MiniBatchSparsePCA": {
+    "inputs": [
+      {
+        "feature_properties": [
+          "isNumericDatatypePropertyShape",
+          "isContinuousPropertyShape",
+          "noMissingValuesPropertyShape",
+          "isScaledPropertyShape"
+        ],
+        "label_properties": [],
+        "dataset_properties": [
+          "isTabularDatasetShape",
+          "minOneComponentPropertyShape"
+        ]
+      }
+    ],
+    "data_outputs": [
+      {
+        "feature_properties": [
+          "isNumericDatatypePropertyShape",
+          "isContinuousPropertyShape",
+          "noMissingValuesPropertyShape"
+        ],
+        "label_properties": [],
+        "dataset_properties": [
+          "isArrayShape",
+          "minOneComponentPropertyShape",
+          "hasReducedDimensionality"
+        ]
+      }
+    ],
+    "model_output": {
+      "model_type": "DimensionalityReductionModel"
+    }
+  }
+}

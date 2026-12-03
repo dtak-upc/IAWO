@@ -1,0 +1,38 @@
+{
+    "KNeighborsRegressor": {
+        "inputs": [
+            {
+                "feature_properties": [
+                    "cb:isNumericDatatypePropertyShape",
+                    "cb:noMissingValuesPropertyShape",
+                    "cb:isScaledPropertyShape"
+                ],
+                "label_properties": [
+                    "cb:isNumericDatatypePropertyShape",
+                    "cb:noMissingValuesPropertyShape"
+                ],
+                "dataset_properties": [
+                    "cb:isTabularDatasetShape",
+                    "cb:minOneComponentPropertyShape",
+                    "cb:minOneLabelPropertyShape"
+                ]
+            }
+        ],
+        "data_outputs": [
+            {
+                "feature_properties": [],
+                "label_properties": [
+                    "cb:isNumericDatatypePropertyShape",
+                    "cb:noMissingValuesPropertyShape"
+                ],
+                "dataset_properties": [
+                    "cb:isTabularDatasetShape",
+                    "cb:minOneLabelPropertyShape"
+                ]
+            }
+        ],
+        "model_output": {
+            "model_type": "KNeighborsRegressorModel"
+        }
+    }
+}

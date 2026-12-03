@@ -1,0 +1,44 @@
+{
+  "PLSCanonical": {
+    "inputs": [
+      {
+        "feature_properties": [
+          "isNumericDatatypePropertyShape",
+          "isContinuousPropertyShape",
+          "noMissingValuesPropertyShape"
+        ],
+        "label_properties": [
+          "isNumericDatatypePropertyShape",
+          "isContinuousPropertyShape",
+          "noMissingValuesPropertyShape"
+        ],
+        "dataset_properties": [
+          "isTabularDatasetShape",
+          "minOneComponentPropertyShape"
+        ]
+      }
+    ],
+    "data_outputs": [
+      {
+        "feature_properties": [
+          "isNumericDatatypePropertyShape",
+          "isContinuousPropertyShape",
+          "noMissingValuesPropertyShape"
+        ],
+        "label_properties": [
+          "isNumericDatatypePropertyShape",
+          "isContinuousPropertyShape",
+          "noMissingValuesPropertyShape"
+        ],
+        "dataset_properties": [
+          "isArrayShape",
+          "minOneComponentPropertyShape",
+          "hasReducedDimensionality"
+        ]
+      }
+    ],
+    "model_output": {
+      "model_type": "DimensionalityReductionModel"
+    }
+  }
+}

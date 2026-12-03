@@ -1,0 +1,34 @@
+{
+    "Nystroem": {
+        "inputs": [
+            {
+                "feature_properties": [
+                    "cb:noMissingValuesPropertyShape",
+                    "cb:isNumericDatatypePropertyShape",
+                    "cb:isScaledPropertyShape"
+                ],
+                "label_properties": [],
+                "dataset_properties": [
+                    "cb:isSquareMatrix",
+                    "cb:minOneComponentPropertyShape"
+                ]
+            }
+        ],
+        "data_outputs": [
+            {
+                "feature_properties": [
+                    "cb:noMissingValuesPropertyShape",
+                    "cb:isNumericDatatypePropertyShape"
+                ],
+                "label_properties": [],
+                "dataset_properties": [
+                    "cb:isSquareMatrix",
+                    "cb:minOneComponentPropertyShape"
+                ]
+            }
+        ],
+        "model_output": {
+            "model_type": "TransformerModel"
+        }
+    }
+}

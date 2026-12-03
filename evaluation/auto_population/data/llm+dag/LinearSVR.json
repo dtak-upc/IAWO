@@ -1,0 +1,38 @@
+{
+  "LinearSVR": {
+    "inputs": [
+      {
+        "feature_properties": [
+          "isNumericDatatypePropertyShape",
+          "noMissingValuesPropertyShape",
+          "isScaledPropertyShape"
+        ],
+        "label_properties": [
+          "isNumericDatatypePropertyShape",
+          "isContinuousPropertyShape",
+          "noMissingValuesPropertyShape"
+        ],
+        "dataset_properties": [
+          "isTabularDatasetShape",
+          "minOneComponentPropertyShape"
+        ]
+      }
+    ],
+    "data_outputs": [
+      {
+        "feature_properties": [],
+        "label_properties": [
+          "isNumericDatatypePropertyShape",
+          "isContinuousPropertyShape",
+          "noMissingValuesPropertyShape"
+        ],
+        "dataset_properties": [
+          "isArrayShape"
+        ]
+      }
+    ],
+    "model_output": {
+      "model_type": "RegressionModel"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+@prefix ab: <https://extremexp.eu/ontology/abox#> .
+@prefix cb: <https://extremexp.eu/ontology/cbox#> .
+@prefix dmop: <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#> .
+@prefix tb: <https://extremexp.eu/ontology/tbox#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+
+ab:AlgorithmConstraint
+	a sh:NodeShape ;
+	#sh:targetClass tb:Algorithm ; #Not needed (ignored by validate function), but it clarifies the purpose of the constraint
+	sh:property [
+		sh:path rdfs:label ;
+        sh:hasValue "SVR"		
+	].
+
+ab:ImplementationConstraint
+    a sh:NodeShape ;
+    sh:or (
+        [
+            sh:property [
+                sh:path tb:specifiesOutput ;
+                sh:qualifiedValueShape [
+                    sh:property [
+                        sh:path (tb:hasSpecTag tb:hasDatatag) ;
+                        sh:hasValue cb:isScaledPropertyShapeFeatureShape ;
+                    ]
+                ] ;
+                sh:qualifiedMaxCount 0 ;
+            ]
+        ]
+        [
+            sh:property [
+                sh:path rdfs:label ;
+                sh:hasValue "MinMaxScaler" ;
+            ]
+        ]
+    ) .
+
+    
+ab:ComponentConstraint 
+	a sh:NodeShape ;
+    sh:targetClass tb:Component .
+    
+
+
+ab:WorkflowConstraint
+	a sh:NodeShape.
+	#sh:targetClass tb:Workflow .

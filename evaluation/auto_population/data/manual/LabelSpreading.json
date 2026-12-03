@@ -1,0 +1,36 @@
+{
+    "LabelSpreading": {
+        "inputs": [
+            {
+                "feature_properties": [
+                    "cb:isNumericDatatypePropertyShape",
+                    "cb:noMissingValuesPropertyShape",
+                    "cb:isScaledPropertyShape"
+                ],
+                "label_properties": [
+                    "cb:isCategoricalPropertyShape"
+                ],
+                "dataset_properties": [
+                    "cb:isTabularDatasetShape",
+                    "cb:minOneComponentPropertyShape",
+                    "cb:exactlyOneLabelPropertyShape"
+                ]
+            }
+        ],
+        "data_outputs": [
+            {
+                "feature_properties": [],
+                "label_properties": [
+                    "cb:isCategoricalPropertyShape"
+                ],
+                "dataset_properties": [
+                    "cb:isTabularDatasetShape",
+                    "cb:exactlyOneLabelPropertyShape"
+                ]
+            }
+        ],
+        "model_output": {
+            "model_type": "LabelSpreadingModel"       
+        }
+    }
+}

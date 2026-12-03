@@ -1,0 +1,34 @@
+{
+    "MiniBatchKMeans": {
+        "inputs": [
+            {
+                "feature_properties": [
+                    "cb:noMissingValuesPropertyShape",
+                    "cb:isNumericDatatypePropertyShape",
+                    "cb:isScaledPropertyShape"
+                ],
+                "label_properties": [],
+                "dataset_properties": [
+                    "cb:isTabularDatasetShape",
+                    "cb:minOneComponentPropertyShape"
+                ]
+            }
+        ],
+        "data_outputs": [
+            {
+                "feature_properties": [],
+                "label_properties": [
+                    "cb:isCategoricalPropertyShape",
+                    "cb:noMissingValuesPropertyShape"
+                ],
+                "dataset_properties": [
+                    "cb:isTabularDatasetShape",
+                    "cb:exactlyOneLabelPropertyShape"
+                ]
+            }
+        ],
+        "model_output": {
+            "model_type": "MinibatchKmeansModel"
+        }
+    }
+}

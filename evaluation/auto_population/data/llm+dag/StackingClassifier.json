@@ -1,0 +1,35 @@
+{
+  "StackingClassifier": {
+    "inputs": [
+      {
+        "feature_properties": [
+          "isCategoricalOrNumericPropertyShape",
+          "noMissingValuesPropertyShape"
+        ],
+        "label_properties": [
+          "isCategoricalPropertyShape",
+          "noMissingValuesPropertyShape"
+        ],
+        "dataset_properties": [
+          "isTabularDatasetShape",
+          "minOneComponentPropertyShape"
+        ]
+      }
+    ],
+    "data_outputs": [
+      {
+        "feature_properties": [],
+        "label_properties": [
+          "isCategoricalPropertyShape",
+          "noMissingValuesPropertyShape"
+        ],
+        "dataset_properties": [
+          "isArrayShape"
+        ]
+      }
+    ],
+    "model_output": {
+      "model_type": "ClassificationModel"
+    }
+  }
+}

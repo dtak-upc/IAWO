@@ -1,0 +1,37 @@
+{
+  "OrthogonalMatchingPursuitCV": {
+    "inputs": [
+      {
+        "feature_properties": [
+          "isNumericDatatypePropertyShape",
+          "noMissingValuesPropertyShape"
+        ],
+        "label_properties": [
+          "isNumericDatatypePropertyShape",
+          "isContinuousPropertyShape",
+          "noMissingValuesPropertyShape"
+        ],
+        "dataset_properties": [
+          "isTabularDatasetShape",
+          "minOneComponentPropertyShape"
+        ]
+      }
+    ],
+    "data_outputs": [
+      {
+        "feature_properties": [],
+        "label_properties": [
+          "isNumericDatatypePropertyShape",
+          "isContinuousPropertyShape",
+          "noMissingValuesPropertyShape"
+        ],
+        "dataset_properties": [
+          "isArrayShape"
+        ]
+      }
+    ],
+    "model_output": {
+      "model_type": "RegressionModel"
+    }
+  }
+}

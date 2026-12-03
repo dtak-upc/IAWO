@@ -1,0 +1,37 @@
+{
+  "HistGradientBoostingRegressor": {
+    "inputs": [
+      {
+        "feature_properties": [
+          "isCategoricalOrNumericPropertyShape",
+          "containsMissingPropertyShape"
+        ],
+        "label_properties": [
+          "isNumericDatatypePropertyShape",
+          "isContinuousPropertyShape",
+          "noMissingValuesPropertyShape"
+        ],
+        "dataset_properties": [
+          "isTabularDatasetShape",
+          "minOneComponentPropertyShape"
+        ]
+      }
+    ],
+    "data_outputs": [
+      {
+        "feature_properties": [],
+        "label_properties": [
+          "isNumericDatatypePropertyShape",
+          "isContinuousPropertyShape",
+          "noMissingValuesPropertyShape"
+        ],
+        "dataset_properties": [
+          "isArrayShape"
+        ]
+      }
+    ],
+    "model_output": {
+      "model_type": "RegressionModel"
+    }
+  }
+}

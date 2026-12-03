@@ -1,0 +1,40 @@
+{
+    "GammaRegressor": {
+        "inputs": [
+            {
+                "feature_properties": [
+                    "cb:noMissingValuesPropertyShape",
+                    "cb:isNumericDatatypePropertyShape",
+                    "cb:isScaledPropertyShape"    
+                ],
+                "label_properties": [
+                    "cb:isNumericDatatypePropertyShape",
+                    "minZeroPropertyShape",
+                    "cb:noMissingValuesPropertyShape"
+                ],
+                "dataset_properties": [
+                    "cb:isTabularDatasetShape",
+                    "cb:minOneComponentPropertyShape",
+                    "cb:exactlyOneLabelPropertyShape"
+                ]
+            }
+        ],
+        "data_outputs": [
+            {
+                "feature_properties": [],
+                "label_properties": [
+                    "cb:isNumericDatatypePropertyShape",
+                    "minZeroPropertyShape",
+                    "cb:noMissingValuesPropertyShape"
+                ],
+                "dataset_properties": [
+                    "cb:isTabularDatasetShape",
+                    "cb:exactlyOneColumnPropertyShape"
+                ]
+            }
+        ],
+        "model_output": {
+            "model_type": "GammaRegressorModel"
+        }
+    }
+}

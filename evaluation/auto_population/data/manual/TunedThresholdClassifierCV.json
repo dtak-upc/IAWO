@@ -1,0 +1,34 @@
+{
+    "TunedThresholdClassifierCV": {
+        "inputs": [
+            {
+                "feature_properties": [],
+                "label_properties": [],
+                "dataset_properties": [
+                    "cb:isTabularDatasetShape",
+                    "cb:minOneComponentPropertyShape",
+                    "cb:minOneLabelPropertyShape"
+                ]
+            }
+        ],
+        "model_input": {
+            "model_type": "Classifier"
+        },
+        "data_outputs": [
+            {
+                "feature_properties": [],
+                "label_properties": [
+                    "cb:noMissingValuesPropertyShape",
+                    "cb:isCategoricalPropertyShape"
+                ],
+                "dataset_properties": [
+                    "cb:isTabularDatasetShape",
+                    "cb:minOneLabelPropertyShape"
+                ]
+            }
+        ],
+        "model_output": {
+            "model_type": "TunedThresholdClassifierCVModel"
+        }
+    }
+}
