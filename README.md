@@ -10,8 +10,6 @@ of input and output requirements.
 
 ## Project Structure
 
-The project is organized into several packages, each responsible for a specific part of the implementation.
-
 ```text
 IAWO/
 │
@@ -53,105 +51,124 @@ IAWO/
 └── README.md
 ```
 
-### Directory and File Descriptions
+
+## Directory and File Descriptions
 
 ### `evaluation/`
 
-Contains the scripts and data used for ontology evaluation.
+Contains the scripts and data used to evaluate the ontology.
 
-- `auto_population/`: Contains the materials for auto_population methodology.
-    - `data/`: Sampled data charactheristics used to compute Precision and Recall metrics
-    - `latex_plot_generator.py`: Generates significant plots given a set of data.
-    - `metric_computer.py`: Computes FN, FP, TP, precision and recall for a given set of data.
-    - `metrics_dag.csv` and `metrics_llm.csv`: The outputs of `metric_computer.py`, corresponding to the metrics computed for prompting with and without source code respectively.
-    -  `sklearn_miner_sampled.json`: The sklearn components considered on the analysis.
-    - `sklearn_sampler.py`: Creates a representative random sample from sklearn components.
+- `auto_population/`: Contains the materials related to the auto-population methodology.
+    - `data/`: Contains sampled data characteristics used to compute precision and recall metrics.
+    - `latex_plot_generator.py`: Generates plots from the evaluation results.
+    - `metric_computer.py`: Computes the number of false positives (FP), false negatives (FN), and true positives (TP), as well as precision and recall.
+    - `metrics_dag.csv` and `metrics_llm.csv`: Store the outputs of `metric_computer.py`, corresponding to the metrics obtained using prompting with and without source-code information, respectively.
+    - `sklearn_miner_sampled.json`: Contains the sampled scikit-learn components considered in the evaluation.
+    - `sklearn_sampler.py`: Generates a representative random sample of scikit-learn components.
 
-- `I2WG/`: Contains the materials related to IAWO validation using I2WG
-    - `data/`: Contains multiple subset of Autos dataset, correspondig to the data complexity dimension.
-    - `intent/`: Contains different intent constrains, correspondig to different levels of intent specificity dimension.
-    - `latex_plot_generator.py`: Generates relevant plots for the evaluation.
+- `I2WG/`: Contains the materials related to the validation of IAWO using I2WG.
+    - `data/`: Contains different subsets of the Autos dataset, corresponding to different levels of data complexity.
+    - `intent/`: Contains different intent constraints, corresponding to different levels of intent specificity.
+    - `latex_plot_generator.py`: Generates the plots used to present the evaluation results.
 
 ### `ontology_population/`
 
-Contains the scripts required to populate IAWO
+Contains the scripts required to populate the IAWO ontology.
 
-- `conceptual_grounding/`: Contain the materials related to conceptual grounding phase.
-    - `classes/`: Support utility scripts for class instantiation.
-    - `conceptual_grounding.py`: Functions to populate the concepts of the ontology related to this phase.
-    - `dataCharacteristics.ttl`: Data characteristics definition.
+- `conceptual_grounding/`: Contains the materials related to the conceptual grounding phase.
+    - `classes/`: Contains utility scripts supporting ontology class instantiation.
+    - `conceptual_grounding.py`: Implements the functions required to populate the ontology concepts associated with this phase.
+    - `dataCharacteristics.ttl`: Defines the data characteristics used in the ontology.
 
-- `operationalization/`: Contain the materials related to operationalization phase.
-    - `llm_input/`: Materials to define the LLM prompts.
-    - `llm_input/`: Contains the LLM results and postprocessing scripts.
-    - `operationalization.py`: Functions to populate the concepts of the ontology related to this phase.
-    - `sklearn_miner.json`: Information of sklearn components extracted from its API.
-    - `sklearn_miner.py`: Script that generates `sklearn_miner.json`.
-- `common.py`: General utility methods.
-- `ontology_populator.py`: Main script for populating IAWO ontology. Executes both conceptual grounding and operationalization phase.
+- `operationalization/`: Contains the materials related to the operationalization phase.
+    - `llm_input/`: Contains the scripts and resources used to define and generate prompts for the LLM.
+    - `llm_output/`: Contains the LLM-generated results and the scripts required to post-process them.
+    - `operationalization.py`: Implements the functions required to populate the ontology concepts associated with this phase.
+    - `sklearn_miner.json`: Stores information about scikit-learn components extracted from its API.
+    - `sklearn_miner.py`: Extracts information from the scikit-learn API and generates `sklearn_miner.json`.
 
+- `common.py`: Provides general-purpose utility functions shared across the project.
+- `ontology_populator.py`: Main entry point for populating the IAWO ontology. It executes both the conceptual grounding and operationalization phases.
 
 ### Root Files
 
-- `TBOX.ttl`: IAWO's TBOX.
-- `CBOX.ttl`: IAWO's CBOX.
+- `TBOX.ttl`: Defines the TBox of IAWO.
+- `CBOX.ttl`: Defines the CBox of IAWO.
 - `requirements.txt`: Lists the Python dependencies required to run the project.
 - `README.md`: Provides project documentation, installation instructions, and usage examples.
 
-## Install python dependecies
-Use the `requirements.txt`file to install the required python dependecies:
-```{shell}
+## Installation
+
+Install the required Python dependencies using `requirements.txt`:
+
+```shell
 pip install -r requirements.txt
 ```
 
+## Ontology Population
 
-## How to populate ontology
+The ontology population process consists of the following steps:
 
-1. Extract information from sklearn API
-```{shell}
-python -m ontology_population.operationalization.sklearn_miner
-```
+1. **Extract information from the scikit-learn API.**
 
-2. Promt to LLM to obtain shapes
-```{shell}
-python -m ontology_population.operationalization.llm_input.prompt_generator
-```
+   ```shell
+   python -m ontology_population.operationalization.sklearn_miner
+   ```
 
-3. Postprocess the obtained shapes
-```{shell}
-python -m ontology_population.operationalization.llm_output.llm_output_processer
-```
+2. **Generate LLM prompts to obtain data characteristics for each algorithm.**
 
-4. Populate ontology
-```{shell}
-python -m ontology_population.ontology_populator
-```
+   ```shell
+   python -m ontology_population.operationalization.llm_input.prompt_generator
+   ```
 
-## Recreate experiments
+3. **Post-process the LLM-generated data characteristics.**
 
-### Auto population
-1. Get a random sample of sklearn components
-```{shell}
-python -m evaluation.auto_population.sklearn_sampler
-```
-2. Manually specify its data characteristics
-3. Promt LLM for the automatic data characteristic generation (with and withoud DAG)
-```{shell}
-python -m evaluation.auto_population.prompt_generator
-```
-4. Extract metrics
-```{shell}
-python -m evaluation.auto_population.metric_computer
-```
-5. Generate plots
-```{shell}
-python -m evaluation.auto_population.latex_plot_generation
-```
+   ```shell
+   python -m ontology_population.operationalization.llm_output.llm_output_processer
+   ```
 
-### I2WG evaluation
-1. Generate plots
-```{shell}
+4. **Populate the ontology.**
+
+   ```shell
+   python -m ontology_population.ontology_populator
+   ```
+
+## Reproducing the Experiments
+
+### Auto-Population Evaluation
+
+1. **Generate a random sample of scikit-learn components.**
+
+   ```shell
+   python -m evaluation.auto_population.sklearn_sampler
+   ```
+
+2. **Manually specify the data characteristics of the sampled components.**
+
+3. **Generate data characteristics using an LLM, with and without DAG information.**
+
+   ```shell
+   python -m evaluation.auto_population.prompt_generator
+   ```
+
+4. **Compute the evaluation metrics.**
+
+   ```shell
+   python -m evaluation.auto_population.metric_computer
+   ```
+
+5. **Generate the evaluation plots.**
+
+   ```shell
+   python -m evaluation.auto_population.latex_plot_generation
+   ```
+
+### I2WG Evaluation
+
+Generate the plots used to present the I2WG evaluation results:
+
+```shell
 python -m evaluation.I2WG.latex_plot_generator
 ```
 
-I2WG source code is available [here](https://github.com/dtak-upc/Intents2Workflows).
+The I2WG source code is available [here](https://github.com/dtak-upc/Intents2Workflows).
