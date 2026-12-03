@@ -1,9 +1,10 @@
 from pathlib import Path
 import random
 import json
+from rdflib import RDF, RDFS, Literal, Graph, SH, XSD
 
 
-from common import *
+from ontology_population.common import tb, cb
 from ontology_population.conceptual_grounding.classes.core import Implementation, IOSpecTag, OutputIOSpec, InputIOSpec, Component, Parameter, AbstractImplementation, FactorParameter
 from ontology_population.conceptual_grounding.classes.python.python_implementation import PythonImplementation
 from ontology_population.conceptual_grounding.classes.python.python_parameter import PythonTextParameter
@@ -11,7 +12,7 @@ from ontology_population.conceptual_grounding.classes.python.python_parameter im
 custom_parameters = {}
 custom_python_parameters = {}
 
-shapesPath = "./ontology_population/operationalization/llm_output/processed_output"
+shapesPath = Path("./ontology_population/operationalization/llm_output/processed_output")
 
 with open('./ontology_population/operationalization/sklearn_miner.json') as f:
     sklearn_components = json.load(f)

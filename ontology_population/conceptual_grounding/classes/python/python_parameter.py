@@ -1,7 +1,10 @@
-from typing import List, Union
+from typing import Union
+from rdflib import URIRef
+
+
 from ontology_population.conceptual_grounding.classes.core.expression import AlgebraicExpression
 from ontology_population.conceptual_grounding.classes.core.parameter import LiteralValue
-from common import *
+from ontology_population.common import cb
 from ontology_population.conceptual_grounding.classes.core.engine_parameter import EngineFactorParameter, EngineNumericParameter, EngineTextParameter
 
 class PythonParameter:

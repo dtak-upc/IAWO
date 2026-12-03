@@ -1,6 +1,4 @@
-import sys
-from rdflib.collection import Collection
-from rdflib import Namespace, Graph, URIRef, Literal, Variable, BNode, RDF, RDFS, SH, OWL, XSD
+from rdflib import Namespace, Graph
 
 dmop = Namespace('http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#')
 tb = Namespace('https://dtak.upc.edu/IAWO/tbox#')

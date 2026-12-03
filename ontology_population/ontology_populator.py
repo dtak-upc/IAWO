@@ -1,6 +1,7 @@
-import sys, os
+import sys
 
-from common import *
+from ontology_population.common import cb, get_graph_IAWO
+from rdflib import URIRef, RDF, OWL, RDFS, Literal, Graph
 
 import ontology_population.conceptual_grounding.conceptual_grounding as conceptual_grounding
 import ontology_population.operationalization.operationalization as operationalization

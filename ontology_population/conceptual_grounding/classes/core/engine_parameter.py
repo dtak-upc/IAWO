@@ -1,5 +1,5 @@
 from typing import Union
-from rdflib import URIRef
+from rdflib import URIRef, XSD
 
 from ontology_population.conceptual_grounding.classes.core.parameter import Parameter, FactorParameter, LiteralValue
 from ontology_population.conceptual_grounding.classes.core.expression import AlgebraicExpression
@@ -7,7 +7,7 @@ from ontology_population.conceptual_grounding.classes.core.expression import Alg
 import os 
 import sys
 sys.path.append(os.path.join(os.path.dirname(__file__), '../../..'))
-from common import *
+
 
 class EngineParameter(Parameter):
     def __init__(self, engine: str, key: str, datatype: URIRef,

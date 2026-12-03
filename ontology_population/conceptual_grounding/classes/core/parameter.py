@@ -1,9 +1,5 @@
 from typing import Union
-
-import os 
-import sys
-sys.path.append(os.path.join(os.path.dirname(__file__), '../../..'))
-from common import *
+from rdflib import XSD, URIRef
 
 LiteralValue = Union[str, bool, int, float, None]
 

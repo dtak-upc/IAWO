@@ -1,11 +1,8 @@
-from typing import List, Union, Tuple, Dict, Any
-
+from typing import List, Union, Tuple, Dict
 from rdflib.collection import Collection
+from rdflib import URIRef, Graph, Namespace, RDF, RDFS, Literal, BNode, Variable
 
-import sys
-import os
-sys.path.append(os.path.join(os.path.dirname(__file__), '../../..'))
-from common import *
+from ontology_population.common import cb, tb
 from ontology_population.conceptual_grounding.classes.core.implementation import Implementation
 from ontology_population.conceptual_grounding.classes.core.transformation import Transformation
 from ontology_population.conceptual_grounding.classes.core.parameter_specification import ParameterSpecification

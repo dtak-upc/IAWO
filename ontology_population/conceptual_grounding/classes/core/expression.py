@@ -1,7 +1,7 @@
 from typing import Union
-from rdflib import Literal, URIRef
+from rdflib import Literal, URIRef, Graph, Namespace, RDF
 from ontology_population.conceptual_grounding.classes.core.parameter import LiteralValue, Parameter
-from common import *
+from ontology_population.common import tb, cb
 
 
 class AlgebraicExpression:

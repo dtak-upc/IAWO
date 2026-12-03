@@ -1,9 +1,7 @@
 from typing import Union
+from rdflib import Literal
 
-import os 
-import sys
-sys.path.append(os.path.join(os.path.dirname(__file__), '../../..'))
-from common import *
+from ontology_population.common import tb
 
 LiteralValue = Union[str, bool, int, float, None]
 

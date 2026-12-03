@@ -1,4 +1,4 @@
-from common import *
+from ontology_population.common import *
 from ontology_population.conceptual_grounding.classes.core import *
 from ontology_population.conceptual_grounding.classes.python.python_implementation import PythonImplementation
 from ontology_population.conceptual_grounding.classes.python.python_parameter import PythonTextParameter, PythonFactorParameter

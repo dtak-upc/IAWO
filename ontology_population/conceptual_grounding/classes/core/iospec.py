@@ -1,6 +1,6 @@
 from typing import List
-from rdflib import Graph, URIRef, BNode, RDF, Literal, Namespace
-from common import *
+from rdflib import Graph, URIRef, BNode, RDF, Literal
+from ontology_population.common import tb, cb
 
 class IOSpecTag:
     def __init__(self, shape:URIRef, importance_level = 0):

@@ -1,4 +1,6 @@
-from common import *
+from rdflib import XSD
+
+from ontology_population.common import cb
 from ontology_population.conceptual_grounding.classes.core import *
 
 FORMATS = ["CSV", "Parquet", "ZIP", "Folder", "NumpyZip", "Lidar_point_cloud"] #TODO automatically get this list

@@ -4,7 +4,7 @@ import jinja2
 from rdflib import URIRef
 
 
-environment = jinja2.Environment(loader=jinja2.FileSystemLoader(["./generation/processing"]))
+environment = jinja2.Environment(loader=jinja2.FileSystemLoader(["./ontology_population/operationalization/llm_output"]))
 
 def uri(value):
     return isinstance(value, URIRef)
@@ -57,10 +57,14 @@ def render_shapes_from_io(io_port, spec_path):
 
         feature_name = f"{feature}FeatureShape"
 
+        print("feature", feature)
         rendered_shape = render_feature_shape(feature_name, feature)
+        print("Guardant", spec_path /f"{feature_name}.ttl")
         with open( spec_path /f"{feature_name}.ttl", mode='w') as f:
             f.write(rendered_shape)
 
+    dependences = set()
+    transformations = set()
     for label in io_port["label_properties"]:
         if label.find('cb:') != -1:
             label = label[3:]
@@ -136,14 +140,15 @@ def process_llm_output(sklearn_components:dict, llm_output='./llm_output/', dest
 
                     
         else:
-            print("Component not materialized")
+            print("Not materialized component")
 
 def main():
-    with open("./sklearn/sklearn_miner.json") as f:
+    with open("./ontology_population/operationalization/sklearn_miner.json") as f:
         raw = f.read()
 
     sklearn_components = json.loads(raw)
-    process_llm_output(sklearn_components)
+    process_llm_output(sklearn_components, llm_output="./ontology_population/operationalization/llm_output/raw_output", 
+                       dest="./ontology_population/operationalization/llm_output/processed_output")
 
 
 if __name__ == '__main__':

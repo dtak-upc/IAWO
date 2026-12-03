@@ -1,8 +1,9 @@
 from typing import List, Union
+from rdflib import URIRef, Namespace, Graph, Literal, RDF, RDFS, Variable
 
 from ontology_population.conceptual_grounding.classes.core.parameter import Parameter, FactorParameter
 from ontology_population.conceptual_grounding.classes.core.iospec import InputIOSpec, OutputIOSpec
-from common import *
+from ontology_population.common import tb, cb
 
 
 LiteralValue = Union[str, bool, int, float, None]

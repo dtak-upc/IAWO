@@ -1,7 +1,7 @@
 import random
+from rdflib import RDF, RDFS, Literal, Graph
 
-
-from common import *
+from ontology_population.common import cb, tb, sh, dmop
 from ontology_population.conceptual_grounding.classes.core import Implementation, IOSpecTag, OutputIOSpec, InputIOSpec, Component, Parameter, AbstractImplementation, FactorParameter
 from ontology_population.conceptual_grounding.classes.python.python_implementation import PythonImplementation
 from ontology_population.conceptual_grounding.classes.python.io import python_reader_implementation, python_writer_implementation

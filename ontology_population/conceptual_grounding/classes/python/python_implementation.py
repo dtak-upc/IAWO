@@ -1,6 +1,7 @@
 from typing import List
+from rdflib import Literal, Namespace, Graph
 
-from common import *
+from ontology_population.common import cb, tb
 from ontology_population.conceptual_grounding.classes.core.implementation import Implementation
 from ontology_population.conceptual_grounding.classes.core.engine_parameter import EngineParameter
 from ontology_population.conceptual_grounding.classes.core.engine_implementation import EngineImplementation

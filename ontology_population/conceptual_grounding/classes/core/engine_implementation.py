@@ -1,12 +1,10 @@
 from typing import List
+from rdflib import URIRef, Namespace, Graph, RDF, Literal
 
-import os 
-import sys
 from ontology_population.conceptual_grounding.classes.core.engine_parameter import EngineParameter, EngineNumericParameter, EngineTextParameter, EngineFactorParameter, EngineSpecificParameter
 from ontology_population.conceptual_grounding.classes.core.implementation import Implementation
 from ontology_population.conceptual_grounding.classes.core.expression import AlgebraicExpression
-sys.path.append(os.path.join(os.path.dirname(__file__), '../../..'))
-from common import *
+from ontology_population.common import tb, cb
 
 class EngineImplementation():
     def __init__(self, name: str, engine: URIRef, baseImplementation: Implementation, parameters: List[EngineParameter], translation_condition: AlgebraicExpression = None, namespace: Namespace = cb) -> None:

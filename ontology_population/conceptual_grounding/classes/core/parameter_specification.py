@@ -1,10 +1,8 @@
 from typing import Union
-
-import os 
-import sys
-sys.path.append(os.path.join(os.path.dirname(__file__), '../../..'))
-from common import *
+from rdflib import URIRef, Literal, Namespace
 from urllib.parse import quote
+
+from ontology_population.common import ab
 
 
 class ParameterSpecification:
