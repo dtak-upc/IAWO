@@ -201,7 +201,7 @@ def main(usedag=False):
     print("Recall", rec)
 
     if usedag:
-        metrics_df.to_csv("./metrics_dagd.csv", index=False, header=True)
+        metrics_df.to_csv("./metrics_dag.csv", index=False, header=True)
     else:
         metrics_df.to_csv("./metrics_llm_.csv", index=False, header=True)
 

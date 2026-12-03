@@ -2,10 +2,10 @@ import random
 import math
 import json
 
-import ontology_population.operationalization.sklearn_miner as sklear_miner
+import ontology_population.operationalization.sklearn_miner as sklearn_miner
 
 
-estimators = [sklear_miner.estimators_transf, sklear_miner.estimators_classification, sklear_miner.estimators_reg, sklear_miner.estimators_clus]
+estimators = [sklearn_miner.estimators_transf, sklearn_miner.estimators_classification, sklearn_miner.estimators_reg, sklearn_miner.estimators_clus]
 percentage = 20
 
 sampled_estimators = {}
