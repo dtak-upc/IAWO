@@ -1,1 +1,9 @@
 rdflib
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+jinja2
+scikit-learn
+pyperclip
