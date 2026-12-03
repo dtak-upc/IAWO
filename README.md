@@ -98,6 +98,12 @@ Contains the scripts required to populate IAWO
 - `requirements.txt`: Lists the Python dependencies required to run the project.
 - `README.md`: Provides project documentation, installation instructions, and usage examples.
 
+## Install python dependecies
+Use the `requirements.txt`file to install the required python dependecies:
+```{shell}
+pip install -r requirements.txt
+```
+
 
 ## How to populate ontology
 
@@ -139,7 +145,7 @@ python -m evaluation.auto_population.metric_computer
 ```
 5. Generate plots
 ```{shell}
-python -m evaluation.auto_population.latex_plot_generator
+python -m evaluation.auto_population.latex_plot_generation
 ```
 
 ### I2WG evaluation
