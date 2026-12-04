@@ -37,9 +37,9 @@ ab:ImplementationConstraint
     ) .
 
     
-ab:ComponentConstraint 
+ab:ConfigurationConstraint 
 	a sh:NodeShape ;
-    sh:targetClass tb:Component .
+    sh:targetClass tb:Configuration .
     
 
 

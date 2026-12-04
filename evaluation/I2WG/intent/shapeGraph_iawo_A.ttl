@@ -22,9 +22,9 @@ ab:ImplementationConstraint
     #sh:targetClass tb:Implementation .
 
     
-ab:ComponentConstraint 
+ab:ConfigurationConstraint 
 	a sh:NodeShape ;
-    sh:targetClass tb:Component .
+    sh:targetClass tb:Configuration .
     
 
 

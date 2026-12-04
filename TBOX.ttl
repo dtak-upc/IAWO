@@ -77,9 +77,9 @@ tb:AlgorithmConstraint a owl:Class ;
     rdfs:subClassOf tb:Constraint ;
     sh:targetClass tb:Algorithm .
 
-tb:ComponentConstraint a owl:Class ;
+tb:ConfigurationConstraint a owl:Class ;
     rdfs:subClassOf tb:Constraint ;
-    sh:targetClass tb:Component .
+    sh:targetClass tb:Configuration .
 
 tb:EngineParameter a owl:Class ;
     rdfs:subClassOf tb:Parameter .
@@ -146,7 +146,7 @@ tb:hasFeature a owl:ObjectProperty ;
     rdfs:range tb:Feature .
 
 tb:hasImplementation a owl:ObjectProperty ;
-    rdfs:domain tb:Component ;
+    rdfs:domain tb:Configuration ;
     rdfs:range tb:Implementation .
 
 tb:hasImportanceLevel a owl:ObjectProperty ;
@@ -183,7 +183,7 @@ tb:hasParameter a owl:ObjectProperty ;
     rdfs:range tb:Parameter .
 
 tb:hasRule a owl:ObjectProperty ;
-    rdfs:domain tb:Component ;
+    rdfs:domain tb:Configuration ;
     rdfs:range tb:Rule .
 
 tb:hasScore a owl:ObjectProperty ;
@@ -195,7 +195,7 @@ tb:hasStep a owl:ObjectProperty ;
     rdfs:range tb:Step .
 
 tb:hasTransformation a owl:ObjectProperty ;
-    rdfs:domain tb:Component ;
+    rdfs:domain tb:Configuration ;
     rdfs:range rdf:List .
 
 tb:hasValue a owl:ObjectProperty ;
@@ -245,7 +245,7 @@ tb:relatedtoTask a owl:ObjectProperty ;
 
 tb:runs a owl:ObjectProperty ;
     rdfs:domain tb:Step ;
-    rdfs:range tb:Component .
+    rdfs:range tb:Configuration .
 
 tb:solves a owl:ObjectProperty ;
     rdfs:domain tb:Algorithm ;
@@ -264,7 +264,7 @@ tb:specifiesOutput a owl:ObjectProperty ;
     rdfs:range tb:DataPort .
 
 tb:specifiesParameter a owl:ObjectProperty ;
-    rdfs:domain tb:Component ;
+    rdfs:domain tb:Configuration ;
     rdfs:range tb:ParameterSpecification .
 
 tb:specifiesValue a owl:ObjectProperty ;
@@ -345,7 +345,7 @@ tb:Constraint a owl:Class ;
 
 tb:Task a owl:Class .
 
-tb:Component a owl:Class .
+tb:Configuration a owl:Class .
 
 tb:Data a owl:Class .
 

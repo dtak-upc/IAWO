@@ -3111,7 +3111,7 @@ cb:SUB a tb:Operation .
 
 cb:SUM a tb:Operation .
 
-cb:component-csv_reader_component a tb:Component ;
+cb:component-csv_reader_component a tb:Configuration ;
     rdfs:label "CSV Reader component" ;
     tb:exposesParameter cb:implementation-data_reader-reader_file ;
     tb:hasImplementation cb:implementation-data_reader ;
@@ -3120,17 +3120,17 @@ cb:component-csv_reader_component a tb:Component ;
                 tb:transformation_query "Set dataset AS output " ] ) ;
     tb:overridesParameter cb:component-csv_reader_component-format_csv_specification .
 
-cb:component-data_partition_component a tb:Component ;
+cb:component-data_partition_component a tb:Configuration ;
     rdfs:label "Data partition component" ;
     tb:hasImplementation cb:implementation-data_partition ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-data_writer_component a tb:Component ;
+cb:component-data_writer_component a tb:Configuration ;
     rdfs:label "Data Writer component" ;
     tb:hasImplementation cb:implementation-data_writer ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-folder_reader_component a tb:Component ;
+cb:component-folder_reader_component a tb:Configuration ;
     rdfs:label "Folder Reader component" ;
     tb:exposesParameter cb:implementation-data_reader-reader_file ;
     tb:hasImplementation cb:implementation-data_reader ;
@@ -3139,7 +3139,7 @@ cb:component-folder_reader_component a tb:Component ;
                 tb:transformation_query "Set dataset AS output " ] ) ;
     tb:overridesParameter cb:component-folder_reader_component-format_folder_specification .
 
-cb:component-lidar_point_cloud_reader_component a tb:Component ;
+cb:component-lidar_point_cloud_reader_component a tb:Configuration ;
     rdfs:label "Lidar_point_cloud Reader component" ;
     tb:exposesParameter cb:implementation-data_reader-reader_file ;
     tb:hasImplementation cb:implementation-data_reader ;
@@ -3148,12 +3148,12 @@ cb:component-lidar_point_cloud_reader_component a tb:Component ;
                 tb:transformation_query "Set dataset AS output " ] ) ;
     tb:overridesParameter cb:component-lidar_point_cloud_reader_component-format_lidar_point_cloud_specification .
 
-cb:component-nonstandard_column_remover_component a tb:Component ;
+cb:component-nonstandard_column_remover_component a tb:Configuration ;
     rdfs:label "Nonstandard column remover component" ;
     tb:hasImplementation cb:implementation-nonstandard_column_remover ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-numpyzip_reader_component a tb:Component ;
+cb:component-numpyzip_reader_component a tb:Configuration ;
     rdfs:label "NumpyZip Reader component" ;
     tb:exposesParameter cb:implementation-data_reader-reader_file ;
     tb:hasImplementation cb:implementation-data_reader ;
@@ -3162,7 +3162,7 @@ cb:component-numpyzip_reader_component a tb:Component ;
                 tb:transformation_query "Set dataset AS output " ] ) ;
     tb:overridesParameter cb:component-numpyzip_reader_component-format_numpyzip_specification .
 
-cb:component-parquet_reader_component a tb:Component ;
+cb:component-parquet_reader_component a tb:Configuration ;
     rdfs:label "Parquet Reader component" ;
     tb:exposesParameter cb:implementation-data_reader-reader_file ;
     tb:hasImplementation cb:implementation-data_reader ;
@@ -3171,7 +3171,7 @@ cb:component-parquet_reader_component a tb:Component ;
                 tb:transformation_query "Set dataset AS output " ] ) ;
     tb:overridesParameter cb:component-parquet_reader_component-format_parquet_specification .
 
-cb:component-zip_reader_component a tb:Component ;
+cb:component-zip_reader_component a tb:Configuration ;
     rdfs:label "ZIP Reader component" ;
     tb:exposesParameter cb:implementation-data_reader-reader_file ;
     tb:hasImplementation cb:implementation-data_reader ;
@@ -8740,1921 +8740,1921 @@ cb:cleaning a tb:Algorithm ;
     rdfs:label "cleaning" ;
     tb:solves cb:DataTransformation .
 
-cb:component-adaboostclassifier_applier_component a tb:ApplierComponent ;
+cb:component-adaboostclassifier_applier_component a tb:ApplierConfiguration ;
     rdfs:label "AdaBoostClassifier Applier Component" ;
     tb:hasImplementation cb:implementation-adaboostclassifier_applier ;
     tb:hasLearner cb:component-adaboostclassifier_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-adaboostclassifier_component a tb:LearnerComponent ;
+cb:component-adaboostclassifier_component a tb:LearnerConfiguration ;
     rdfs:label "AdaBoostClassifier Component" ;
     tb:hasApplier cb:component-adaboostclassifier_applier_component ;
     tb:hasImplementation cb:implementation-adaboostclassifier ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-adaboostregressor_applier_component a tb:ApplierComponent ;
+cb:component-adaboostregressor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "AdaBoostRegressor Applier Component" ;
     tb:hasImplementation cb:implementation-adaboostregressor_applier ;
     tb:hasLearner cb:component-adaboostregressor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-adaboostregressor_component a tb:LearnerComponent ;
+cb:component-adaboostregressor_component a tb:LearnerConfiguration ;
     rdfs:label "AdaBoostRegressor Component" ;
     tb:hasApplier cb:component-adaboostregressor_applier_component ;
     tb:hasImplementation cb:implementation-adaboostregressor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-additivechi2sampler_applier_component a tb:ApplierComponent ;
+cb:component-additivechi2sampler_applier_component a tb:ApplierConfiguration ;
     rdfs:label "AdditiveChi2Sampler Applier Component" ;
     tb:hasImplementation cb:implementation-additivechi2sampler_applier ;
     tb:hasLearner cb:component-additivechi2sampler_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-additivechi2sampler_component a tb:LearnerComponent ;
+cb:component-additivechi2sampler_component a tb:LearnerConfiguration ;
     rdfs:label "AdditiveChi2Sampler Component" ;
     tb:hasApplier cb:component-additivechi2sampler_applier_component ;
     tb:hasImplementation cb:implementation-additivechi2sampler ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-affinitypropagation_applier_component a tb:ApplierComponent ;
+cb:component-affinitypropagation_applier_component a tb:ApplierConfiguration ;
     rdfs:label "AffinityPropagation Applier Component" ;
     tb:hasImplementation cb:implementation-affinitypropagation_applier ;
     tb:hasLearner cb:component-affinitypropagation_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-affinitypropagation_component a tb:LearnerComponent ;
+cb:component-affinitypropagation_component a tb:LearnerConfiguration ;
     rdfs:label "AffinityPropagation Component" ;
     tb:hasApplier cb:component-affinitypropagation_applier_component ;
     tb:hasImplementation cb:implementation-affinitypropagation ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-agglomerativeclustering_applier_component a tb:ApplierComponent ;
+cb:component-agglomerativeclustering_applier_component a tb:ApplierConfiguration ;
     rdfs:label "AgglomerativeClustering Applier Component" ;
     tb:hasImplementation cb:implementation-agglomerativeclustering_applier ;
     tb:hasLearner cb:component-agglomerativeclustering_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-agglomerativeclustering_component a tb:LearnerComponent ;
+cb:component-agglomerativeclustering_component a tb:LearnerConfiguration ;
     rdfs:label "AgglomerativeClustering Component" ;
     tb:hasApplier cb:component-agglomerativeclustering_applier_component ;
     tb:hasImplementation cb:implementation-agglomerativeclustering ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-ardregression_applier_component a tb:ApplierComponent ;
+cb:component-ardregression_applier_component a tb:ApplierConfiguration ;
     rdfs:label "ARDRegression Applier Component" ;
     tb:hasImplementation cb:implementation-ardregression_applier ;
     tb:hasLearner cb:component-ardregression_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-ardregression_component a tb:LearnerComponent ;
+cb:component-ardregression_component a tb:LearnerConfiguration ;
     rdfs:label "ARDRegression Component" ;
     tb:hasApplier cb:component-ardregression_applier_component ;
     tb:hasImplementation cb:implementation-ardregression ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-baggingclassifier_applier_component a tb:ApplierComponent ;
+cb:component-baggingclassifier_applier_component a tb:ApplierConfiguration ;
     rdfs:label "BaggingClassifier Applier Component" ;
     tb:hasImplementation cb:implementation-baggingclassifier_applier ;
     tb:hasLearner cb:component-baggingclassifier_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-baggingclassifier_component a tb:LearnerComponent ;
+cb:component-baggingclassifier_component a tb:LearnerConfiguration ;
     rdfs:label "BaggingClassifier Component" ;
     tb:hasApplier cb:component-baggingclassifier_applier_component ;
     tb:hasImplementation cb:implementation-baggingclassifier ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-baggingregressor_applier_component a tb:ApplierComponent ;
+cb:component-baggingregressor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "BaggingRegressor Applier Component" ;
     tb:hasImplementation cb:implementation-baggingregressor_applier ;
     tb:hasLearner cb:component-baggingregressor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-baggingregressor_component a tb:LearnerComponent ;
+cb:component-baggingregressor_component a tb:LearnerConfiguration ;
     rdfs:label "BaggingRegressor Component" ;
     tb:hasApplier cb:component-baggingregressor_applier_component ;
     tb:hasImplementation cb:implementation-baggingregressor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-bayesianridge_applier_component a tb:ApplierComponent ;
+cb:component-bayesianridge_applier_component a tb:ApplierConfiguration ;
     rdfs:label "BayesianRidge Applier Component" ;
     tb:hasImplementation cb:implementation-bayesianridge_applier ;
     tb:hasLearner cb:component-bayesianridge_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-bayesianridge_component a tb:LearnerComponent ;
+cb:component-bayesianridge_component a tb:LearnerConfiguration ;
     rdfs:label "BayesianRidge Component" ;
     tb:hasApplier cb:component-bayesianridge_applier_component ;
     tb:hasImplementation cb:implementation-bayesianridge ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-bernoullinb_applier_component a tb:ApplierComponent ;
+cb:component-bernoullinb_applier_component a tb:ApplierConfiguration ;
     rdfs:label "BernoulliNB Applier Component" ;
     tb:hasImplementation cb:implementation-bernoullinb_applier ;
     tb:hasLearner cb:component-bernoullinb_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-bernoullinb_component a tb:LearnerComponent ;
+cb:component-bernoullinb_component a tb:LearnerConfiguration ;
     rdfs:label "BernoulliNB Component" ;
     tb:hasApplier cb:component-bernoullinb_applier_component ;
     tb:hasImplementation cb:implementation-bernoullinb ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-bernoullirbm_applier_component a tb:ApplierComponent ;
+cb:component-bernoullirbm_applier_component a tb:ApplierConfiguration ;
     rdfs:label "BernoulliRBM Applier Component" ;
     tb:hasImplementation cb:implementation-bernoullirbm_applier ;
     tb:hasLearner cb:component-bernoullirbm_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-bernoullirbm_component a tb:LearnerComponent ;
+cb:component-bernoullirbm_component a tb:LearnerConfiguration ;
     rdfs:label "BernoulliRBM Component" ;
     tb:hasApplier cb:component-bernoullirbm_applier_component ;
     tb:hasImplementation cb:implementation-bernoullirbm ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-binarizer_applier_component a tb:ApplierComponent ;
+cb:component-binarizer_applier_component a tb:ApplierConfiguration ;
     rdfs:label "Binarizer Applier Component" ;
     tb:hasImplementation cb:implementation-binarizer_applier ;
     tb:hasLearner cb:component-binarizer_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-binarizer_component a tb:LearnerComponent ;
+cb:component-binarizer_component a tb:LearnerConfiguration ;
     rdfs:label "Binarizer Component" ;
     tb:hasApplier cb:component-binarizer_applier_component ;
     tb:hasImplementation cb:implementation-binarizer ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-birch_applier_component a tb:ApplierComponent ;
+cb:component-birch_applier_component a tb:ApplierConfiguration ;
     rdfs:label "Birch Applier Component" ;
     tb:hasImplementation cb:implementation-birch_applier ;
     tb:hasLearner cb:component-birch_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-birch_component a tb:LearnerComponent ;
+cb:component-birch_component a tb:LearnerConfiguration ;
     rdfs:label "Birch Component" ;
     tb:hasApplier cb:component-birch_applier_component ;
     tb:hasImplementation cb:implementation-birch ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-bisectingkmeans_applier_component a tb:ApplierComponent ;
+cb:component-bisectingkmeans_applier_component a tb:ApplierConfiguration ;
     rdfs:label "BisectingKMeans Applier Component" ;
     tb:hasImplementation cb:implementation-bisectingkmeans_applier ;
     tb:hasLearner cb:component-bisectingkmeans_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-bisectingkmeans_component a tb:LearnerComponent ;
+cb:component-bisectingkmeans_component a tb:LearnerConfiguration ;
     rdfs:label "BisectingKMeans Component" ;
     tb:hasApplier cb:component-bisectingkmeans_applier_component ;
     tb:hasImplementation cb:implementation-bisectingkmeans ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-calibratedclassifiercv_applier_component a tb:ApplierComponent ;
+cb:component-calibratedclassifiercv_applier_component a tb:ApplierConfiguration ;
     rdfs:label "CalibratedClassifierCV Applier Component" ;
     tb:hasImplementation cb:implementation-calibratedclassifiercv_applier ;
     tb:hasLearner cb:component-calibratedclassifiercv_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-calibratedclassifiercv_component a tb:LearnerComponent ;
+cb:component-calibratedclassifiercv_component a tb:LearnerConfiguration ;
     rdfs:label "CalibratedClassifierCV Component" ;
     tb:hasApplier cb:component-calibratedclassifiercv_applier_component ;
     tb:hasImplementation cb:implementation-calibratedclassifiercv ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-categoricalnb_applier_component a tb:ApplierComponent ;
+cb:component-categoricalnb_applier_component a tb:ApplierConfiguration ;
     rdfs:label "CategoricalNB Applier Component" ;
     tb:hasImplementation cb:implementation-categoricalnb_applier ;
     tb:hasLearner cb:component-categoricalnb_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-categoricalnb_component a tb:LearnerComponent ;
+cb:component-categoricalnb_component a tb:LearnerConfiguration ;
     rdfs:label "CategoricalNB Component" ;
     tb:hasApplier cb:component-categoricalnb_applier_component ;
     tb:hasImplementation cb:implementation-categoricalnb ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-cca_applier_component a tb:ApplierComponent ;
+cb:component-cca_applier_component a tb:ApplierConfiguration ;
     rdfs:label "CCA Applier Component" ;
     tb:hasImplementation cb:implementation-cca_applier ;
     tb:hasLearner cb:component-cca_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-cca_component a tb:LearnerComponent ;
+cb:component-cca_component a tb:LearnerConfiguration ;
     rdfs:label "CCA Component" ;
     tb:hasApplier cb:component-cca_applier_component ;
     tb:hasImplementation cb:implementation-cca ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-complementnb_applier_component a tb:ApplierComponent ;
+cb:component-complementnb_applier_component a tb:ApplierConfiguration ;
     rdfs:label "ComplementNB Applier Component" ;
     tb:hasImplementation cb:implementation-complementnb_applier ;
     tb:hasLearner cb:component-complementnb_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-complementnb_component a tb:LearnerComponent ;
+cb:component-complementnb_component a tb:LearnerConfiguration ;
     rdfs:label "ComplementNB Component" ;
     tb:hasApplier cb:component-complementnb_applier_component ;
     tb:hasImplementation cb:implementation-complementnb ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-dbscan_applier_component a tb:ApplierComponent ;
+cb:component-dbscan_applier_component a tb:ApplierConfiguration ;
     rdfs:label "DBSCAN Applier Component" ;
     tb:hasImplementation cb:implementation-dbscan_applier ;
     tb:hasLearner cb:component-dbscan_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-dbscan_component a tb:LearnerComponent ;
+cb:component-dbscan_component a tb:LearnerConfiguration ;
     rdfs:label "DBSCAN Component" ;
     tb:hasApplier cb:component-dbscan_applier_component ;
     tb:hasImplementation cb:implementation-dbscan ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-decisiontreeclassifier_applier_component a tb:ApplierComponent ;
+cb:component-decisiontreeclassifier_applier_component a tb:ApplierConfiguration ;
     rdfs:label "DecisionTreeClassifier Applier Component" ;
     tb:hasImplementation cb:implementation-decisiontreeclassifier_applier ;
     tb:hasLearner cb:component-decisiontreeclassifier_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-decisiontreeclassifier_component a tb:LearnerComponent ;
+cb:component-decisiontreeclassifier_component a tb:LearnerConfiguration ;
     rdfs:label "DecisionTreeClassifier Component" ;
     tb:hasApplier cb:component-decisiontreeclassifier_applier_component ;
     tb:hasImplementation cb:implementation-decisiontreeclassifier ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-decisiontreeregressor_applier_component a tb:ApplierComponent ;
+cb:component-decisiontreeregressor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "DecisionTreeRegressor Applier Component" ;
     tb:hasImplementation cb:implementation-decisiontreeregressor_applier ;
     tb:hasLearner cb:component-decisiontreeregressor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-decisiontreeregressor_component a tb:LearnerComponent ;
+cb:component-decisiontreeregressor_component a tb:LearnerConfiguration ;
     rdfs:label "DecisionTreeRegressor Component" ;
     tb:hasApplier cb:component-decisiontreeregressor_applier_component ;
     tb:hasImplementation cb:implementation-decisiontreeregressor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-dictionarylearning_applier_component a tb:ApplierComponent ;
+cb:component-dictionarylearning_applier_component a tb:ApplierConfiguration ;
     rdfs:label "DictionaryLearning Applier Component" ;
     tb:hasImplementation cb:implementation-dictionarylearning_applier ;
     tb:hasLearner cb:component-dictionarylearning_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-dictionarylearning_component a tb:LearnerComponent ;
+cb:component-dictionarylearning_component a tb:LearnerConfiguration ;
     rdfs:label "DictionaryLearning Component" ;
     tb:hasApplier cb:component-dictionarylearning_applier_component ;
     tb:hasImplementation cb:implementation-dictionarylearning ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-dictvectorizer_applier_component a tb:ApplierComponent ;
+cb:component-dictvectorizer_applier_component a tb:ApplierConfiguration ;
     rdfs:label "DictVectorizer Applier Component" ;
     tb:hasImplementation cb:implementation-dictvectorizer_applier ;
     tb:hasLearner cb:component-dictvectorizer_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-dictvectorizer_component a tb:LearnerComponent ;
+cb:component-dictvectorizer_component a tb:LearnerConfiguration ;
     rdfs:label "DictVectorizer Component" ;
     tb:hasApplier cb:component-dictvectorizer_applier_component ;
     tb:hasImplementation cb:implementation-dictvectorizer ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-dummyclassifier_applier_component a tb:ApplierComponent ;
+cb:component-dummyclassifier_applier_component a tb:ApplierConfiguration ;
     rdfs:label "DummyClassifier Applier Component" ;
     tb:hasImplementation cb:implementation-dummyclassifier_applier ;
     tb:hasLearner cb:component-dummyclassifier_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-dummyclassifier_component a tb:LearnerComponent ;
+cb:component-dummyclassifier_component a tb:LearnerConfiguration ;
     rdfs:label "DummyClassifier Component" ;
     tb:hasApplier cb:component-dummyclassifier_applier_component ;
     tb:hasImplementation cb:implementation-dummyclassifier ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-dummyregressor_applier_component a tb:ApplierComponent ;
+cb:component-dummyregressor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "DummyRegressor Applier Component" ;
     tb:hasImplementation cb:implementation-dummyregressor_applier ;
     tb:hasLearner cb:component-dummyregressor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-dummyregressor_component a tb:LearnerComponent ;
+cb:component-dummyregressor_component a tb:LearnerConfiguration ;
     rdfs:label "DummyRegressor Component" ;
     tb:hasApplier cb:component-dummyregressor_applier_component ;
     tb:hasImplementation cb:implementation-dummyregressor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-elasticnet_applier_component a tb:ApplierComponent ;
+cb:component-elasticnet_applier_component a tb:ApplierConfiguration ;
     rdfs:label "ElasticNet Applier Component" ;
     tb:hasImplementation cb:implementation-elasticnet_applier ;
     tb:hasLearner cb:component-elasticnet_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-elasticnet_component a tb:LearnerComponent ;
+cb:component-elasticnet_component a tb:LearnerConfiguration ;
     rdfs:label "ElasticNet Component" ;
     tb:hasApplier cb:component-elasticnet_applier_component ;
     tb:hasImplementation cb:implementation-elasticnet ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-elasticnetcv_applier_component a tb:ApplierComponent ;
+cb:component-elasticnetcv_applier_component a tb:ApplierConfiguration ;
     rdfs:label "ElasticNetCV Applier Component" ;
     tb:hasImplementation cb:implementation-elasticnetcv_applier ;
     tb:hasLearner cb:component-elasticnetcv_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-elasticnetcv_component a tb:LearnerComponent ;
+cb:component-elasticnetcv_component a tb:LearnerConfiguration ;
     rdfs:label "ElasticNetCV Component" ;
     tb:hasApplier cb:component-elasticnetcv_applier_component ;
     tb:hasImplementation cb:implementation-elasticnetcv ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-extratreeclassifier_applier_component a tb:ApplierComponent ;
+cb:component-extratreeclassifier_applier_component a tb:ApplierConfiguration ;
     rdfs:label "ExtraTreeClassifier Applier Component" ;
     tb:hasImplementation cb:implementation-extratreeclassifier_applier ;
     tb:hasLearner cb:component-extratreeclassifier_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-extratreeclassifier_component a tb:LearnerComponent ;
+cb:component-extratreeclassifier_component a tb:LearnerConfiguration ;
     rdfs:label "ExtraTreeClassifier Component" ;
     tb:hasApplier cb:component-extratreeclassifier_applier_component ;
     tb:hasImplementation cb:implementation-extratreeclassifier ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-extratreeregressor_applier_component a tb:ApplierComponent ;
+cb:component-extratreeregressor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "ExtraTreeRegressor Applier Component" ;
     tb:hasImplementation cb:implementation-extratreeregressor_applier ;
     tb:hasLearner cb:component-extratreeregressor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-extratreeregressor_component a tb:LearnerComponent ;
+cb:component-extratreeregressor_component a tb:LearnerConfiguration ;
     rdfs:label "ExtraTreeRegressor Component" ;
     tb:hasApplier cb:component-extratreeregressor_applier_component ;
     tb:hasImplementation cb:implementation-extratreeregressor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-extratreesclassifier_applier_component a tb:ApplierComponent ;
+cb:component-extratreesclassifier_applier_component a tb:ApplierConfiguration ;
     rdfs:label "ExtraTreesClassifier Applier Component" ;
     tb:hasImplementation cb:implementation-extratreesclassifier_applier ;
     tb:hasLearner cb:component-extratreesclassifier_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-extratreesclassifier_component a tb:LearnerComponent ;
+cb:component-extratreesclassifier_component a tb:LearnerConfiguration ;
     rdfs:label "ExtraTreesClassifier Component" ;
     tb:hasApplier cb:component-extratreesclassifier_applier_component ;
     tb:hasImplementation cb:implementation-extratreesclassifier ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-extratreesregressor_applier_component a tb:ApplierComponent ;
+cb:component-extratreesregressor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "ExtraTreesRegressor Applier Component" ;
     tb:hasImplementation cb:implementation-extratreesregressor_applier ;
     tb:hasLearner cb:component-extratreesregressor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-extratreesregressor_component a tb:LearnerComponent ;
+cb:component-extratreesregressor_component a tb:LearnerConfiguration ;
     rdfs:label "ExtraTreesRegressor Component" ;
     tb:hasApplier cb:component-extratreesregressor_applier_component ;
     tb:hasImplementation cb:implementation-extratreesregressor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-factoranalysis_applier_component a tb:ApplierComponent ;
+cb:component-factoranalysis_applier_component a tb:ApplierConfiguration ;
     rdfs:label "FactorAnalysis Applier Component" ;
     tb:hasImplementation cb:implementation-factoranalysis_applier ;
     tb:hasLearner cb:component-factoranalysis_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-factoranalysis_component a tb:LearnerComponent ;
+cb:component-factoranalysis_component a tb:LearnerConfiguration ;
     rdfs:label "FactorAnalysis Component" ;
     tb:hasApplier cb:component-factoranalysis_applier_component ;
     tb:hasImplementation cb:implementation-factoranalysis ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-fastica_applier_component a tb:ApplierComponent ;
+cb:component-fastica_applier_component a tb:ApplierConfiguration ;
     rdfs:label "FastICA Applier Component" ;
     tb:hasImplementation cb:implementation-fastica_applier ;
     tb:hasLearner cb:component-fastica_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-fastica_component a tb:LearnerComponent ;
+cb:component-fastica_component a tb:LearnerConfiguration ;
     rdfs:label "FastICA Component" ;
     tb:hasApplier cb:component-fastica_applier_component ;
     tb:hasImplementation cb:implementation-fastica ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-featureagglomeration_applier_component a tb:ApplierComponent ;
+cb:component-featureagglomeration_applier_component a tb:ApplierConfiguration ;
     rdfs:label "FeatureAgglomeration Applier Component" ;
     tb:hasImplementation cb:implementation-featureagglomeration_applier ;
     tb:hasLearner cb:component-featureagglomeration_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-featureagglomeration_component a tb:LearnerComponent ;
+cb:component-featureagglomeration_component a tb:LearnerConfiguration ;
     rdfs:label "FeatureAgglomeration Component" ;
     tb:hasApplier cb:component-featureagglomeration_applier_component ;
     tb:hasImplementation cb:implementation-featureagglomeration ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-featurehasher_applier_component a tb:ApplierComponent ;
+cb:component-featurehasher_applier_component a tb:ApplierConfiguration ;
     rdfs:label "FeatureHasher Applier Component" ;
     tb:hasImplementation cb:implementation-featurehasher_applier ;
     tb:hasLearner cb:component-featurehasher_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-featurehasher_component a tb:LearnerComponent ;
+cb:component-featurehasher_component a tb:LearnerConfiguration ;
     rdfs:label "FeatureHasher Component" ;
     tb:hasApplier cb:component-featurehasher_applier_component ;
     tb:hasImplementation cb:implementation-featurehasher ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-functiontransformer_applier_component a tb:ApplierComponent ;
+cb:component-functiontransformer_applier_component a tb:ApplierConfiguration ;
     rdfs:label "FunctionTransformer Applier Component" ;
     tb:hasImplementation cb:implementation-functiontransformer_applier ;
     tb:hasLearner cb:component-functiontransformer_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-functiontransformer_component a tb:LearnerComponent ;
+cb:component-functiontransformer_component a tb:LearnerConfiguration ;
     rdfs:label "FunctionTransformer Component" ;
     tb:hasApplier cb:component-functiontransformer_applier_component ;
     tb:hasImplementation cb:implementation-functiontransformer ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-gammaregressor_applier_component a tb:ApplierComponent ;
+cb:component-gammaregressor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "GammaRegressor Applier Component" ;
     tb:hasImplementation cb:implementation-gammaregressor_applier ;
     tb:hasLearner cb:component-gammaregressor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-gammaregressor_component a tb:LearnerComponent ;
+cb:component-gammaregressor_component a tb:LearnerConfiguration ;
     rdfs:label "GammaRegressor Component" ;
     tb:hasApplier cb:component-gammaregressor_applier_component ;
     tb:hasImplementation cb:implementation-gammaregressor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-gaussiannb_applier_component a tb:ApplierComponent ;
+cb:component-gaussiannb_applier_component a tb:ApplierConfiguration ;
     rdfs:label "GaussianNB Applier Component" ;
     tb:hasImplementation cb:implementation-gaussiannb_applier ;
     tb:hasLearner cb:component-gaussiannb_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-gaussiannb_component a tb:LearnerComponent ;
+cb:component-gaussiannb_component a tb:LearnerConfiguration ;
     rdfs:label "GaussianNB Component" ;
     tb:hasApplier cb:component-gaussiannb_applier_component ;
     tb:hasImplementation cb:implementation-gaussiannb ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-gaussianprocessclassifier_applier_component a tb:ApplierComponent ;
+cb:component-gaussianprocessclassifier_applier_component a tb:ApplierConfiguration ;
     rdfs:label "GaussianProcessClassifier Applier Component" ;
     tb:hasImplementation cb:implementation-gaussianprocessclassifier_applier ;
     tb:hasLearner cb:component-gaussianprocessclassifier_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-gaussianprocessclassifier_component a tb:LearnerComponent ;
+cb:component-gaussianprocessclassifier_component a tb:LearnerConfiguration ;
     rdfs:label "GaussianProcessClassifier Component" ;
     tb:hasApplier cb:component-gaussianprocessclassifier_applier_component ;
     tb:hasImplementation cb:implementation-gaussianprocessclassifier ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-gaussianprocessregressor_applier_component a tb:ApplierComponent ;
+cb:component-gaussianprocessregressor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "GaussianProcessRegressor Applier Component" ;
     tb:hasImplementation cb:implementation-gaussianprocessregressor_applier ;
     tb:hasLearner cb:component-gaussianprocessregressor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-gaussianprocessregressor_component a tb:LearnerComponent ;
+cb:component-gaussianprocessregressor_component a tb:LearnerConfiguration ;
     rdfs:label "GaussianProcessRegressor Component" ;
     tb:hasApplier cb:component-gaussianprocessregressor_applier_component ;
     tb:hasImplementation cb:implementation-gaussianprocessregressor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-gaussianrandomprojection_applier_component a tb:ApplierComponent ;
+cb:component-gaussianrandomprojection_applier_component a tb:ApplierConfiguration ;
     rdfs:label "GaussianRandomProjection Applier Component" ;
     tb:hasImplementation cb:implementation-gaussianrandomprojection_applier ;
     tb:hasLearner cb:component-gaussianrandomprojection_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-gaussianrandomprojection_component a tb:LearnerComponent ;
+cb:component-gaussianrandomprojection_component a tb:LearnerConfiguration ;
     rdfs:label "GaussianRandomProjection Component" ;
     tb:hasApplier cb:component-gaussianrandomprojection_applier_component ;
     tb:hasImplementation cb:implementation-gaussianrandomprojection ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-genericunivariateselect_applier_component a tb:ApplierComponent ;
+cb:component-genericunivariateselect_applier_component a tb:ApplierConfiguration ;
     rdfs:label "GenericUnivariateSelect Applier Component" ;
     tb:hasImplementation cb:implementation-genericunivariateselect_applier ;
     tb:hasLearner cb:component-genericunivariateselect_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-genericunivariateselect_component a tb:LearnerComponent ;
+cb:component-genericunivariateselect_component a tb:LearnerConfiguration ;
     rdfs:label "GenericUnivariateSelect Component" ;
     tb:hasApplier cb:component-genericunivariateselect_applier_component ;
     tb:hasImplementation cb:implementation-genericunivariateselect ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-gradientboostingclassifier_applier_component a tb:ApplierComponent ;
+cb:component-gradientboostingclassifier_applier_component a tb:ApplierConfiguration ;
     rdfs:label "GradientBoostingClassifier Applier Component" ;
     tb:hasImplementation cb:implementation-gradientboostingclassifier_applier ;
     tb:hasLearner cb:component-gradientboostingclassifier_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-gradientboostingclassifier_component a tb:LearnerComponent ;
+cb:component-gradientboostingclassifier_component a tb:LearnerConfiguration ;
     rdfs:label "GradientBoostingClassifier Component" ;
     tb:hasApplier cb:component-gradientboostingclassifier_applier_component ;
     tb:hasImplementation cb:implementation-gradientboostingclassifier ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-gradientboostingregressor_applier_component a tb:ApplierComponent ;
+cb:component-gradientboostingregressor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "GradientBoostingRegressor Applier Component" ;
     tb:hasImplementation cb:implementation-gradientboostingregressor_applier ;
     tb:hasLearner cb:component-gradientboostingregressor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-gradientboostingregressor_component a tb:LearnerComponent ;
+cb:component-gradientboostingregressor_component a tb:LearnerConfiguration ;
     rdfs:label "GradientBoostingRegressor Component" ;
     tb:hasApplier cb:component-gradientboostingregressor_applier_component ;
     tb:hasImplementation cb:implementation-gradientboostingregressor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-hashingvectorizer_applier_component a tb:ApplierComponent ;
+cb:component-hashingvectorizer_applier_component a tb:ApplierConfiguration ;
     rdfs:label "HashingVectorizer Applier Component" ;
     tb:hasImplementation cb:implementation-hashingvectorizer_applier ;
     tb:hasLearner cb:component-hashingvectorizer_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-hashingvectorizer_component a tb:LearnerComponent ;
+cb:component-hashingvectorizer_component a tb:LearnerConfiguration ;
     rdfs:label "HashingVectorizer Component" ;
     tb:hasApplier cb:component-hashingvectorizer_applier_component ;
     tb:hasImplementation cb:implementation-hashingvectorizer ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-hdbscan_applier_component a tb:ApplierComponent ;
+cb:component-hdbscan_applier_component a tb:ApplierConfiguration ;
     rdfs:label "HDBSCAN Applier Component" ;
     tb:hasImplementation cb:implementation-hdbscan_applier ;
     tb:hasLearner cb:component-hdbscan_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-hdbscan_component a tb:LearnerComponent ;
+cb:component-hdbscan_component a tb:LearnerConfiguration ;
     rdfs:label "HDBSCAN Component" ;
     tb:hasApplier cb:component-hdbscan_applier_component ;
     tb:hasImplementation cb:implementation-hdbscan ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-histgradientboostingclassifier_applier_component a tb:ApplierComponent ;
+cb:component-histgradientboostingclassifier_applier_component a tb:ApplierConfiguration ;
     rdfs:label "HistGradientBoostingClassifier Applier Component" ;
     tb:hasImplementation cb:implementation-histgradientboostingclassifier_applier ;
     tb:hasLearner cb:component-histgradientboostingclassifier_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-histgradientboostingclassifier_component a tb:LearnerComponent ;
+cb:component-histgradientboostingclassifier_component a tb:LearnerConfiguration ;
     rdfs:label "HistGradientBoostingClassifier Component" ;
     tb:hasApplier cb:component-histgradientboostingclassifier_applier_component ;
     tb:hasImplementation cb:implementation-histgradientboostingclassifier ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-histgradientboostingregressor_applier_component a tb:ApplierComponent ;
+cb:component-histgradientboostingregressor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "HistGradientBoostingRegressor Applier Component" ;
     tb:hasImplementation cb:implementation-histgradientboostingregressor_applier ;
     tb:hasLearner cb:component-histgradientboostingregressor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-histgradientboostingregressor_component a tb:LearnerComponent ;
+cb:component-histgradientboostingregressor_component a tb:LearnerConfiguration ;
     rdfs:label "HistGradientBoostingRegressor Component" ;
     tb:hasApplier cb:component-histgradientboostingregressor_applier_component ;
     tb:hasImplementation cb:implementation-histgradientboostingregressor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-huberregressor_applier_component a tb:ApplierComponent ;
+cb:component-huberregressor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "HuberRegressor Applier Component" ;
     tb:hasImplementation cb:implementation-huberregressor_applier ;
     tb:hasLearner cb:component-huberregressor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-huberregressor_component a tb:LearnerComponent ;
+cb:component-huberregressor_component a tb:LearnerConfiguration ;
     rdfs:label "HuberRegressor Component" ;
     tb:hasApplier cb:component-huberregressor_applier_component ;
     tb:hasImplementation cb:implementation-huberregressor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-incrementalpca_applier_component a tb:ApplierComponent ;
+cb:component-incrementalpca_applier_component a tb:ApplierConfiguration ;
     rdfs:label "IncrementalPCA Applier Component" ;
     tb:hasImplementation cb:implementation-incrementalpca_applier ;
     tb:hasLearner cb:component-incrementalpca_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-incrementalpca_component a tb:LearnerComponent ;
+cb:component-incrementalpca_component a tb:LearnerConfiguration ;
     rdfs:label "IncrementalPCA Component" ;
     tb:hasApplier cb:component-incrementalpca_applier_component ;
     tb:hasImplementation cb:implementation-incrementalpca ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-isomap_applier_component a tb:ApplierComponent ;
+cb:component-isomap_applier_component a tb:ApplierConfiguration ;
     rdfs:label "Isomap Applier Component" ;
     tb:hasImplementation cb:implementation-isomap_applier ;
     tb:hasLearner cb:component-isomap_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-isomap_component a tb:LearnerComponent ;
+cb:component-isomap_component a tb:LearnerConfiguration ;
     rdfs:label "Isomap Component" ;
     tb:hasApplier cb:component-isomap_applier_component ;
     tb:hasImplementation cb:implementation-isomap ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-isotonicregression_applier_component a tb:ApplierComponent ;
+cb:component-isotonicregression_applier_component a tb:ApplierConfiguration ;
     rdfs:label "IsotonicRegression Applier Component" ;
     tb:hasImplementation cb:implementation-isotonicregression_applier ;
     tb:hasLearner cb:component-isotonicregression_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-isotonicregression_component a tb:LearnerComponent ;
+cb:component-isotonicregression_component a tb:LearnerConfiguration ;
     rdfs:label "IsotonicRegression Component" ;
     tb:hasApplier cb:component-isotonicregression_applier_component ;
     tb:hasImplementation cb:implementation-isotonicregression ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-kbinsdiscretizer_applier_component a tb:ApplierComponent ;
+cb:component-kbinsdiscretizer_applier_component a tb:ApplierConfiguration ;
     rdfs:label "KBinsDiscretizer Applier Component" ;
     tb:hasImplementation cb:implementation-kbinsdiscretizer_applier ;
     tb:hasLearner cb:component-kbinsdiscretizer_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-kbinsdiscretizer_component a tb:LearnerComponent ;
+cb:component-kbinsdiscretizer_component a tb:LearnerConfiguration ;
     rdfs:label "KBinsDiscretizer Component" ;
     tb:hasApplier cb:component-kbinsdiscretizer_applier_component ;
     tb:hasImplementation cb:implementation-kbinsdiscretizer ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-kernelcenterer_applier_component a tb:ApplierComponent ;
+cb:component-kernelcenterer_applier_component a tb:ApplierConfiguration ;
     rdfs:label "KernelCenterer Applier Component" ;
     tb:hasImplementation cb:implementation-kernelcenterer_applier ;
     tb:hasLearner cb:component-kernelcenterer_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-kernelcenterer_component a tb:LearnerComponent ;
+cb:component-kernelcenterer_component a tb:LearnerConfiguration ;
     rdfs:label "KernelCenterer Component" ;
     tb:hasApplier cb:component-kernelcenterer_applier_component ;
     tb:hasImplementation cb:implementation-kernelcenterer ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-kernelpca_applier_component a tb:ApplierComponent ;
+cb:component-kernelpca_applier_component a tb:ApplierConfiguration ;
     rdfs:label "KernelPCA Applier Component" ;
     tb:hasImplementation cb:implementation-kernelpca_applier ;
     tb:hasLearner cb:component-kernelpca_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-kernelpca_component a tb:LearnerComponent ;
+cb:component-kernelpca_component a tb:LearnerConfiguration ;
     rdfs:label "KernelPCA Component" ;
     tb:hasApplier cb:component-kernelpca_applier_component ;
     tb:hasImplementation cb:implementation-kernelpca ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-kernelridge_applier_component a tb:ApplierComponent ;
+cb:component-kernelridge_applier_component a tb:ApplierConfiguration ;
     rdfs:label "KernelRidge Applier Component" ;
     tb:hasImplementation cb:implementation-kernelridge_applier ;
     tb:hasLearner cb:component-kernelridge_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-kernelridge_component a tb:LearnerComponent ;
+cb:component-kernelridge_component a tb:LearnerConfiguration ;
     rdfs:label "KernelRidge Component" ;
     tb:hasApplier cb:component-kernelridge_applier_component ;
     tb:hasImplementation cb:implementation-kernelridge ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-kmeans_applier_component a tb:ApplierComponent ;
+cb:component-kmeans_applier_component a tb:ApplierConfiguration ;
     rdfs:label "KMeans Applier Component" ;
     tb:hasImplementation cb:implementation-kmeans_applier ;
     tb:hasLearner cb:component-kmeans_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-kmeans_component a tb:LearnerComponent ;
+cb:component-kmeans_component a tb:LearnerConfiguration ;
     rdfs:label "KMeans Component" ;
     tb:hasApplier cb:component-kmeans_applier_component ;
     tb:hasImplementation cb:implementation-kmeans ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-kneighborsclassifier_applier_component a tb:ApplierComponent ;
+cb:component-kneighborsclassifier_applier_component a tb:ApplierConfiguration ;
     rdfs:label "KNeighborsClassifier Applier Component" ;
     tb:hasImplementation cb:implementation-kneighborsclassifier_applier ;
     tb:hasLearner cb:component-kneighborsclassifier_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-kneighborsclassifier_component a tb:LearnerComponent ;
+cb:component-kneighborsclassifier_component a tb:LearnerConfiguration ;
     rdfs:label "KNeighborsClassifier Component" ;
     tb:hasApplier cb:component-kneighborsclassifier_applier_component ;
     tb:hasImplementation cb:implementation-kneighborsclassifier ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-kneighborsregressor_applier_component a tb:ApplierComponent ;
+cb:component-kneighborsregressor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "KNeighborsRegressor Applier Component" ;
     tb:hasImplementation cb:implementation-kneighborsregressor_applier ;
     tb:hasLearner cb:component-kneighborsregressor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-kneighborsregressor_component a tb:LearnerComponent ;
+cb:component-kneighborsregressor_component a tb:LearnerConfiguration ;
     rdfs:label "KNeighborsRegressor Component" ;
     tb:hasApplier cb:component-kneighborsregressor_applier_component ;
     tb:hasImplementation cb:implementation-kneighborsregressor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-kneighborstransformer_applier_component a tb:ApplierComponent ;
+cb:component-kneighborstransformer_applier_component a tb:ApplierConfiguration ;
     rdfs:label "KNeighborsTransformer Applier Component" ;
     tb:hasImplementation cb:implementation-kneighborstransformer_applier ;
     tb:hasLearner cb:component-kneighborstransformer_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-kneighborstransformer_component a tb:LearnerComponent ;
+cb:component-kneighborstransformer_component a tb:LearnerConfiguration ;
     rdfs:label "KNeighborsTransformer Component" ;
     tb:hasApplier cb:component-kneighborstransformer_applier_component ;
     tb:hasImplementation cb:implementation-kneighborstransformer ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-knnimputer_applier_component a tb:ApplierComponent ;
+cb:component-knnimputer_applier_component a tb:ApplierConfiguration ;
     rdfs:label "KNNImputer Applier Component" ;
     tb:hasImplementation cb:implementation-knnimputer_applier ;
     tb:hasLearner cb:component-knnimputer_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-knnimputer_component a tb:LearnerComponent ;
+cb:component-knnimputer_component a tb:LearnerConfiguration ;
     rdfs:label "KNNImputer Component" ;
     tb:hasApplier cb:component-knnimputer_applier_component ;
     tb:hasImplementation cb:implementation-knnimputer ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-labelbinarizer_applier_component a tb:ApplierComponent ;
+cb:component-labelbinarizer_applier_component a tb:ApplierConfiguration ;
     rdfs:label "LabelBinarizer Applier Component" ;
     tb:hasImplementation cb:implementation-labelbinarizer_applier ;
     tb:hasLearner cb:component-labelbinarizer_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-labelbinarizer_component a tb:LearnerComponent ;
+cb:component-labelbinarizer_component a tb:LearnerConfiguration ;
     rdfs:label "LabelBinarizer Component" ;
     tb:hasApplier cb:component-labelbinarizer_applier_component ;
     tb:hasImplementation cb:implementation-labelbinarizer ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-labelencoder_applier_component a tb:ApplierComponent ;
+cb:component-labelencoder_applier_component a tb:ApplierConfiguration ;
     rdfs:label "LabelEncoder Applier Component" ;
     tb:hasImplementation cb:implementation-labelencoder_applier ;
     tb:hasLearner cb:component-labelencoder_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-labelencoder_component a tb:LearnerComponent ;
+cb:component-labelencoder_component a tb:LearnerConfiguration ;
     rdfs:label "LabelEncoder Component" ;
     tb:hasApplier cb:component-labelencoder_applier_component ;
     tb:hasImplementation cb:implementation-labelencoder ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-labelpropagation_applier_component a tb:ApplierComponent ;
+cb:component-labelpropagation_applier_component a tb:ApplierConfiguration ;
     rdfs:label "LabelPropagation Applier Component" ;
     tb:hasImplementation cb:implementation-labelpropagation_applier ;
     tb:hasLearner cb:component-labelpropagation_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-labelpropagation_component a tb:LearnerComponent ;
+cb:component-labelpropagation_component a tb:LearnerConfiguration ;
     rdfs:label "LabelPropagation Component" ;
     tb:hasApplier cb:component-labelpropagation_applier_component ;
     tb:hasImplementation cb:implementation-labelpropagation ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-labelspreading_applier_component a tb:ApplierComponent ;
+cb:component-labelspreading_applier_component a tb:ApplierConfiguration ;
     rdfs:label "LabelSpreading Applier Component" ;
     tb:hasImplementation cb:implementation-labelspreading_applier ;
     tb:hasLearner cb:component-labelspreading_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-labelspreading_component a tb:LearnerComponent ;
+cb:component-labelspreading_component a tb:LearnerConfiguration ;
     rdfs:label "LabelSpreading Component" ;
     tb:hasApplier cb:component-labelspreading_applier_component ;
     tb:hasImplementation cb:implementation-labelspreading ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-lars_applier_component a tb:ApplierComponent ;
+cb:component-lars_applier_component a tb:ApplierConfiguration ;
     rdfs:label "Lars Applier Component" ;
     tb:hasImplementation cb:implementation-lars_applier ;
     tb:hasLearner cb:component-lars_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-lars_component a tb:LearnerComponent ;
+cb:component-lars_component a tb:LearnerConfiguration ;
     rdfs:label "Lars Component" ;
     tb:hasApplier cb:component-lars_applier_component ;
     tb:hasImplementation cb:implementation-lars ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-larscv_applier_component a tb:ApplierComponent ;
+cb:component-larscv_applier_component a tb:ApplierConfiguration ;
     rdfs:label "LarsCV Applier Component" ;
     tb:hasImplementation cb:implementation-larscv_applier ;
     tb:hasLearner cb:component-larscv_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-larscv_component a tb:LearnerComponent ;
+cb:component-larscv_component a tb:LearnerConfiguration ;
     rdfs:label "LarsCV Component" ;
     tb:hasApplier cb:component-larscv_applier_component ;
     tb:hasImplementation cb:implementation-larscv ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-lasso_applier_component a tb:ApplierComponent ;
+cb:component-lasso_applier_component a tb:ApplierConfiguration ;
     rdfs:label "Lasso Applier Component" ;
     tb:hasImplementation cb:implementation-lasso_applier ;
     tb:hasLearner cb:component-lasso_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-lasso_component a tb:LearnerComponent ;
+cb:component-lasso_component a tb:LearnerConfiguration ;
     rdfs:label "Lasso Component" ;
     tb:hasApplier cb:component-lasso_applier_component ;
     tb:hasImplementation cb:implementation-lasso ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-lassocv_applier_component a tb:ApplierComponent ;
+cb:component-lassocv_applier_component a tb:ApplierConfiguration ;
     rdfs:label "LassoCV Applier Component" ;
     tb:hasImplementation cb:implementation-lassocv_applier ;
     tb:hasLearner cb:component-lassocv_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-lassocv_component a tb:LearnerComponent ;
+cb:component-lassocv_component a tb:LearnerConfiguration ;
     rdfs:label "LassoCV Component" ;
     tb:hasApplier cb:component-lassocv_applier_component ;
     tb:hasImplementation cb:implementation-lassocv ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-lassolars_applier_component a tb:ApplierComponent ;
+cb:component-lassolars_applier_component a tb:ApplierConfiguration ;
     rdfs:label "LassoLars Applier Component" ;
     tb:hasImplementation cb:implementation-lassolars_applier ;
     tb:hasLearner cb:component-lassolars_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-lassolars_component a tb:LearnerComponent ;
+cb:component-lassolars_component a tb:LearnerConfiguration ;
     rdfs:label "LassoLars Component" ;
     tb:hasApplier cb:component-lassolars_applier_component ;
     tb:hasImplementation cb:implementation-lassolars ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-lassolarscv_applier_component a tb:ApplierComponent ;
+cb:component-lassolarscv_applier_component a tb:ApplierConfiguration ;
     rdfs:label "LassoLarsCV Applier Component" ;
     tb:hasImplementation cb:implementation-lassolarscv_applier ;
     tb:hasLearner cb:component-lassolarscv_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-lassolarscv_component a tb:LearnerComponent ;
+cb:component-lassolarscv_component a tb:LearnerConfiguration ;
     rdfs:label "LassoLarsCV Component" ;
     tb:hasApplier cb:component-lassolarscv_applier_component ;
     tb:hasImplementation cb:implementation-lassolarscv ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-lassolarsic_applier_component a tb:ApplierComponent ;
+cb:component-lassolarsic_applier_component a tb:ApplierConfiguration ;
     rdfs:label "LassoLarsIC Applier Component" ;
     tb:hasImplementation cb:implementation-lassolarsic_applier ;
     tb:hasLearner cb:component-lassolarsic_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-lassolarsic_component a tb:LearnerComponent ;
+cb:component-lassolarsic_component a tb:LearnerConfiguration ;
     rdfs:label "LassoLarsIC Component" ;
     tb:hasApplier cb:component-lassolarsic_applier_component ;
     tb:hasImplementation cb:implementation-lassolarsic ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-latentdirichletallocation_applier_component a tb:ApplierComponent ;
+cb:component-latentdirichletallocation_applier_component a tb:ApplierConfiguration ;
     rdfs:label "LatentDirichletAllocation Applier Component" ;
     tb:hasImplementation cb:implementation-latentdirichletallocation_applier ;
     tb:hasLearner cb:component-latentdirichletallocation_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-latentdirichletallocation_component a tb:LearnerComponent ;
+cb:component-latentdirichletallocation_component a tb:LearnerConfiguration ;
     rdfs:label "LatentDirichletAllocation Component" ;
     tb:hasApplier cb:component-latentdirichletallocation_applier_component ;
     tb:hasImplementation cb:implementation-latentdirichletallocation ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-lineardiscriminantanalysis_applier_component a tb:ApplierComponent ;
+cb:component-lineardiscriminantanalysis_applier_component a tb:ApplierConfiguration ;
     rdfs:label "LinearDiscriminantAnalysis Applier Component" ;
     tb:hasImplementation cb:implementation-lineardiscriminantanalysis_applier ;
     tb:hasLearner cb:component-lineardiscriminantanalysis_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-lineardiscriminantanalysis_component a tb:LearnerComponent ;
+cb:component-lineardiscriminantanalysis_component a tb:LearnerConfiguration ;
     rdfs:label "LinearDiscriminantAnalysis Component" ;
     tb:hasApplier cb:component-lineardiscriminantanalysis_applier_component ;
     tb:hasImplementation cb:implementation-lineardiscriminantanalysis ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-linearregression_applier_component a tb:ApplierComponent ;
+cb:component-linearregression_applier_component a tb:ApplierConfiguration ;
     rdfs:label "LinearRegression Applier Component" ;
     tb:hasImplementation cb:implementation-linearregression_applier ;
     tb:hasLearner cb:component-linearregression_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-linearregression_component a tb:LearnerComponent ;
+cb:component-linearregression_component a tb:LearnerConfiguration ;
     rdfs:label "LinearRegression Component" ;
     tb:hasApplier cb:component-linearregression_applier_component ;
     tb:hasImplementation cb:implementation-linearregression ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-linearsvc_applier_component a tb:ApplierComponent ;
+cb:component-linearsvc_applier_component a tb:ApplierConfiguration ;
     rdfs:label "LinearSVC Applier Component" ;
     tb:hasImplementation cb:implementation-linearsvc_applier ;
     tb:hasLearner cb:component-linearsvc_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-linearsvc_component a tb:LearnerComponent ;
+cb:component-linearsvc_component a tb:LearnerConfiguration ;
     rdfs:label "LinearSVC Component" ;
     tb:hasApplier cb:component-linearsvc_applier_component ;
     tb:hasImplementation cb:implementation-linearsvc ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-linearsvr_applier_component a tb:ApplierComponent ;
+cb:component-linearsvr_applier_component a tb:ApplierConfiguration ;
     rdfs:label "LinearSVR Applier Component" ;
     tb:hasImplementation cb:implementation-linearsvr_applier ;
     tb:hasLearner cb:component-linearsvr_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-linearsvr_component a tb:LearnerComponent ;
+cb:component-linearsvr_component a tb:LearnerConfiguration ;
     rdfs:label "LinearSVR Component" ;
     tb:hasApplier cb:component-linearsvr_applier_component ;
     tb:hasImplementation cb:implementation-linearsvr ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-locallylinearembedding_applier_component a tb:ApplierComponent ;
+cb:component-locallylinearembedding_applier_component a tb:ApplierConfiguration ;
     rdfs:label "LocallyLinearEmbedding Applier Component" ;
     tb:hasImplementation cb:implementation-locallylinearembedding_applier ;
     tb:hasLearner cb:component-locallylinearembedding_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-locallylinearembedding_component a tb:LearnerComponent ;
+cb:component-locallylinearembedding_component a tb:LearnerConfiguration ;
     rdfs:label "LocallyLinearEmbedding Component" ;
     tb:hasApplier cb:component-locallylinearembedding_applier_component ;
     tb:hasImplementation cb:implementation-locallylinearembedding ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-logisticregression_applier_component a tb:ApplierComponent ;
+cb:component-logisticregression_applier_component a tb:ApplierConfiguration ;
     rdfs:label "LogisticRegression Applier Component" ;
     tb:hasImplementation cb:implementation-logisticregression_applier ;
     tb:hasLearner cb:component-logisticregression_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-logisticregression_component a tb:LearnerComponent ;
+cb:component-logisticregression_component a tb:LearnerConfiguration ;
     rdfs:label "LogisticRegression Component" ;
     tb:hasApplier cb:component-logisticregression_applier_component ;
     tb:hasImplementation cb:implementation-logisticregression ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-logisticregressioncv_applier_component a tb:ApplierComponent ;
+cb:component-logisticregressioncv_applier_component a tb:ApplierConfiguration ;
     rdfs:label "LogisticRegressionCV Applier Component" ;
     tb:hasImplementation cb:implementation-logisticregressioncv_applier ;
     tb:hasLearner cb:component-logisticregressioncv_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-logisticregressioncv_component a tb:LearnerComponent ;
+cb:component-logisticregressioncv_component a tb:LearnerConfiguration ;
     rdfs:label "LogisticRegressionCV Component" ;
     tb:hasApplier cb:component-logisticregressioncv_applier_component ;
     tb:hasImplementation cb:implementation-logisticregressioncv ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-maxabsscaler_applier_component a tb:ApplierComponent ;
+cb:component-maxabsscaler_applier_component a tb:ApplierConfiguration ;
     rdfs:label "MaxAbsScaler Applier Component" ;
     tb:hasImplementation cb:implementation-maxabsscaler_applier ;
     tb:hasLearner cb:component-maxabsscaler_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-maxabsscaler_component a tb:LearnerComponent ;
+cb:component-maxabsscaler_component a tb:LearnerConfiguration ;
     rdfs:label "MaxAbsScaler Component" ;
     tb:hasApplier cb:component-maxabsscaler_applier_component ;
     tb:hasImplementation cb:implementation-maxabsscaler ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-meanshift_applier_component a tb:ApplierComponent ;
+cb:component-meanshift_applier_component a tb:ApplierConfiguration ;
     rdfs:label "MeanShift Applier Component" ;
     tb:hasImplementation cb:implementation-meanshift_applier ;
     tb:hasLearner cb:component-meanshift_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-meanshift_component a tb:LearnerComponent ;
+cb:component-meanshift_component a tb:LearnerConfiguration ;
     rdfs:label "MeanShift Component" ;
     tb:hasApplier cb:component-meanshift_applier_component ;
     tb:hasImplementation cb:implementation-meanshift ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-minibatchdictionarylearning_applier_component a tb:ApplierComponent ;
+cb:component-minibatchdictionarylearning_applier_component a tb:ApplierConfiguration ;
     rdfs:label "MiniBatchDictionaryLearning Applier Component" ;
     tb:hasImplementation cb:implementation-minibatchdictionarylearning_applier ;
     tb:hasLearner cb:component-minibatchdictionarylearning_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-minibatchdictionarylearning_component a tb:LearnerComponent ;
+cb:component-minibatchdictionarylearning_component a tb:LearnerConfiguration ;
     rdfs:label "MiniBatchDictionaryLearning Component" ;
     tb:hasApplier cb:component-minibatchdictionarylearning_applier_component ;
     tb:hasImplementation cb:implementation-minibatchdictionarylearning ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-minibatchkmeans_applier_component a tb:ApplierComponent ;
+cb:component-minibatchkmeans_applier_component a tb:ApplierConfiguration ;
     rdfs:label "MiniBatchKMeans Applier Component" ;
     tb:hasImplementation cb:implementation-minibatchkmeans_applier ;
     tb:hasLearner cb:component-minibatchkmeans_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-minibatchkmeans_component a tb:LearnerComponent ;
+cb:component-minibatchkmeans_component a tb:LearnerConfiguration ;
     rdfs:label "MiniBatchKMeans Component" ;
     tb:hasApplier cb:component-minibatchkmeans_applier_component ;
     tb:hasImplementation cb:implementation-minibatchkmeans ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-minibatchnmf_applier_component a tb:ApplierComponent ;
+cb:component-minibatchnmf_applier_component a tb:ApplierConfiguration ;
     rdfs:label "MiniBatchNMF Applier Component" ;
     tb:hasImplementation cb:implementation-minibatchnmf_applier ;
     tb:hasLearner cb:component-minibatchnmf_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-minibatchnmf_component a tb:LearnerComponent ;
+cb:component-minibatchnmf_component a tb:LearnerConfiguration ;
     rdfs:label "MiniBatchNMF Component" ;
     tb:hasApplier cb:component-minibatchnmf_applier_component ;
     tb:hasImplementation cb:implementation-minibatchnmf ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-minibatchsparsepca_applier_component a tb:ApplierComponent ;
+cb:component-minibatchsparsepca_applier_component a tb:ApplierConfiguration ;
     rdfs:label "MiniBatchSparsePCA Applier Component" ;
     tb:hasImplementation cb:implementation-minibatchsparsepca_applier ;
     tb:hasLearner cb:component-minibatchsparsepca_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-minibatchsparsepca_component a tb:LearnerComponent ;
+cb:component-minibatchsparsepca_component a tb:LearnerConfiguration ;
     rdfs:label "MiniBatchSparsePCA Component" ;
     tb:hasApplier cb:component-minibatchsparsepca_applier_component ;
     tb:hasImplementation cb:implementation-minibatchsparsepca ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-minmaxscaler_applier_component a tb:ApplierComponent ;
+cb:component-minmaxscaler_applier_component a tb:ApplierConfiguration ;
     rdfs:label "MinMaxScaler Applier Component" ;
     tb:hasImplementation cb:implementation-minmaxscaler_applier ;
     tb:hasLearner cb:component-minmaxscaler_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-minmaxscaler_component a tb:LearnerComponent ;
+cb:component-minmaxscaler_component a tb:LearnerConfiguration ;
     rdfs:label "MinMaxScaler Component" ;
     tb:hasApplier cb:component-minmaxscaler_applier_component ;
     tb:hasImplementation cb:implementation-minmaxscaler ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-mlpclassifier_applier_component a tb:ApplierComponent ;
+cb:component-mlpclassifier_applier_component a tb:ApplierConfiguration ;
     rdfs:label "MLPClassifier Applier Component" ;
     tb:hasImplementation cb:implementation-mlpclassifier_applier ;
     tb:hasLearner cb:component-mlpclassifier_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-mlpclassifier_component a tb:LearnerComponent ;
+cb:component-mlpclassifier_component a tb:LearnerConfiguration ;
     rdfs:label "MLPClassifier Component" ;
     tb:hasApplier cb:component-mlpclassifier_applier_component ;
     tb:hasImplementation cb:implementation-mlpclassifier ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-mlpregressor_applier_component a tb:ApplierComponent ;
+cb:component-mlpregressor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "MLPRegressor Applier Component" ;
     tb:hasImplementation cb:implementation-mlpregressor_applier ;
     tb:hasLearner cb:component-mlpregressor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-mlpregressor_component a tb:LearnerComponent ;
+cb:component-mlpregressor_component a tb:LearnerConfiguration ;
     rdfs:label "MLPRegressor Component" ;
     tb:hasApplier cb:component-mlpregressor_applier_component ;
     tb:hasImplementation cb:implementation-mlpregressor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-multilabelbinarizer_applier_component a tb:ApplierComponent ;
+cb:component-multilabelbinarizer_applier_component a tb:ApplierConfiguration ;
     rdfs:label "MultiLabelBinarizer Applier Component" ;
     tb:hasImplementation cb:implementation-multilabelbinarizer_applier ;
     tb:hasLearner cb:component-multilabelbinarizer_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-multilabelbinarizer_component a tb:LearnerComponent ;
+cb:component-multilabelbinarizer_component a tb:LearnerConfiguration ;
     rdfs:label "MultiLabelBinarizer Component" ;
     tb:hasApplier cb:component-multilabelbinarizer_applier_component ;
     tb:hasImplementation cb:implementation-multilabelbinarizer ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-multinomialnb_applier_component a tb:ApplierComponent ;
+cb:component-multinomialnb_applier_component a tb:ApplierConfiguration ;
     rdfs:label "MultinomialNB Applier Component" ;
     tb:hasImplementation cb:implementation-multinomialnb_applier ;
     tb:hasLearner cb:component-multinomialnb_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-multinomialnb_component a tb:LearnerComponent ;
+cb:component-multinomialnb_component a tb:LearnerConfiguration ;
     rdfs:label "MultinomialNB Component" ;
     tb:hasApplier cb:component-multinomialnb_applier_component ;
     tb:hasImplementation cb:implementation-multinomialnb ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-multitaskelasticnet_applier_component a tb:ApplierComponent ;
+cb:component-multitaskelasticnet_applier_component a tb:ApplierConfiguration ;
     rdfs:label "MultiTaskElasticNet Applier Component" ;
     tb:hasImplementation cb:implementation-multitaskelasticnet_applier ;
     tb:hasLearner cb:component-multitaskelasticnet_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-multitaskelasticnet_component a tb:LearnerComponent ;
+cb:component-multitaskelasticnet_component a tb:LearnerConfiguration ;
     rdfs:label "MultiTaskElasticNet Component" ;
     tb:hasApplier cb:component-multitaskelasticnet_applier_component ;
     tb:hasImplementation cb:implementation-multitaskelasticnet ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-multitaskelasticnetcv_applier_component a tb:ApplierComponent ;
+cb:component-multitaskelasticnetcv_applier_component a tb:ApplierConfiguration ;
     rdfs:label "MultiTaskElasticNetCV Applier Component" ;
     tb:hasImplementation cb:implementation-multitaskelasticnetcv_applier ;
     tb:hasLearner cb:component-multitaskelasticnetcv_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-multitaskelasticnetcv_component a tb:LearnerComponent ;
+cb:component-multitaskelasticnetcv_component a tb:LearnerConfiguration ;
     rdfs:label "MultiTaskElasticNetCV Component" ;
     tb:hasApplier cb:component-multitaskelasticnetcv_applier_component ;
     tb:hasImplementation cb:implementation-multitaskelasticnetcv ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-multitasklasso_applier_component a tb:ApplierComponent ;
+cb:component-multitasklasso_applier_component a tb:ApplierConfiguration ;
     rdfs:label "MultiTaskLasso Applier Component" ;
     tb:hasImplementation cb:implementation-multitasklasso_applier ;
     tb:hasLearner cb:component-multitasklasso_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-multitasklasso_component a tb:LearnerComponent ;
+cb:component-multitasklasso_component a tb:LearnerConfiguration ;
     rdfs:label "MultiTaskLasso Component" ;
     tb:hasApplier cb:component-multitasklasso_applier_component ;
     tb:hasImplementation cb:implementation-multitasklasso ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-multitasklassocv_applier_component a tb:ApplierComponent ;
+cb:component-multitasklassocv_applier_component a tb:ApplierConfiguration ;
     rdfs:label "MultiTaskLassoCV Applier Component" ;
     tb:hasImplementation cb:implementation-multitasklassocv_applier ;
     tb:hasLearner cb:component-multitasklassocv_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-multitasklassocv_component a tb:LearnerComponent ;
+cb:component-multitasklassocv_component a tb:LearnerConfiguration ;
     rdfs:label "MultiTaskLassoCV Component" ;
     tb:hasApplier cb:component-multitasklassocv_applier_component ;
     tb:hasImplementation cb:implementation-multitasklassocv ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-nearestcentroid_applier_component a tb:ApplierComponent ;
+cb:component-nearestcentroid_applier_component a tb:ApplierConfiguration ;
     rdfs:label "NearestCentroid Applier Component" ;
     tb:hasImplementation cb:implementation-nearestcentroid_applier ;
     tb:hasLearner cb:component-nearestcentroid_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-nearestcentroid_component a tb:LearnerComponent ;
+cb:component-nearestcentroid_component a tb:LearnerConfiguration ;
     rdfs:label "NearestCentroid Component" ;
     tb:hasApplier cb:component-nearestcentroid_applier_component ;
     tb:hasImplementation cb:implementation-nearestcentroid ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-neighborhoodcomponentsanalysis_applier_component a tb:ApplierComponent ;
+cb:component-neighborhoodcomponentsanalysis_applier_component a tb:ApplierConfiguration ;
     rdfs:label "NeighborhoodComponentsAnalysis Applier Component" ;
     tb:hasImplementation cb:implementation-neighborhoodcomponentsanalysis_applier ;
     tb:hasLearner cb:component-neighborhoodcomponentsanalysis_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-neighborhoodcomponentsanalysis_component a tb:LearnerComponent ;
+cb:component-neighborhoodcomponentsanalysis_component a tb:LearnerConfiguration ;
     rdfs:label "NeighborhoodComponentsAnalysis Component" ;
     tb:hasApplier cb:component-neighborhoodcomponentsanalysis_applier_component ;
     tb:hasImplementation cb:implementation-neighborhoodcomponentsanalysis ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-nmf_applier_component a tb:ApplierComponent ;
+cb:component-nmf_applier_component a tb:ApplierConfiguration ;
     rdfs:label "NMF Applier Component" ;
     tb:hasImplementation cb:implementation-nmf_applier ;
     tb:hasLearner cb:component-nmf_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-nmf_component a tb:LearnerComponent ;
+cb:component-nmf_component a tb:LearnerConfiguration ;
     rdfs:label "NMF Component" ;
     tb:hasApplier cb:component-nmf_applier_component ;
     tb:hasImplementation cb:implementation-nmf ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-normalizer_applier_component a tb:ApplierComponent ;
+cb:component-normalizer_applier_component a tb:ApplierConfiguration ;
     rdfs:label "Normalizer Applier Component" ;
     tb:hasImplementation cb:implementation-normalizer_applier ;
     tb:hasLearner cb:component-normalizer_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-normalizer_component a tb:LearnerComponent ;
+cb:component-normalizer_component a tb:LearnerConfiguration ;
     rdfs:label "Normalizer Component" ;
     tb:hasApplier cb:component-normalizer_applier_component ;
     tb:hasImplementation cb:implementation-normalizer ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-nusvc_applier_component a tb:ApplierComponent ;
+cb:component-nusvc_applier_component a tb:ApplierConfiguration ;
     rdfs:label "NuSVC Applier Component" ;
     tb:hasImplementation cb:implementation-nusvc_applier ;
     tb:hasLearner cb:component-nusvc_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-nusvc_component a tb:LearnerComponent ;
+cb:component-nusvc_component a tb:LearnerConfiguration ;
     rdfs:label "NuSVC Component" ;
     tb:hasApplier cb:component-nusvc_applier_component ;
     tb:hasImplementation cb:implementation-nusvc ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-nusvr_applier_component a tb:ApplierComponent ;
+cb:component-nusvr_applier_component a tb:ApplierConfiguration ;
     rdfs:label "NuSVR Applier Component" ;
     tb:hasImplementation cb:implementation-nusvr_applier ;
     tb:hasLearner cb:component-nusvr_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-nusvr_component a tb:LearnerComponent ;
+cb:component-nusvr_component a tb:LearnerConfiguration ;
     rdfs:label "NuSVR Component" ;
     tb:hasApplier cb:component-nusvr_applier_component ;
     tb:hasImplementation cb:implementation-nusvr ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-nystroem_applier_component a tb:ApplierComponent ;
+cb:component-nystroem_applier_component a tb:ApplierConfiguration ;
     rdfs:label "Nystroem Applier Component" ;
     tb:hasImplementation cb:implementation-nystroem_applier ;
     tb:hasLearner cb:component-nystroem_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-nystroem_component a tb:LearnerComponent ;
+cb:component-nystroem_component a tb:LearnerConfiguration ;
     rdfs:label "Nystroem Component" ;
     tb:hasApplier cb:component-nystroem_applier_component ;
     tb:hasImplementation cb:implementation-nystroem ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-onehotencoder_applier_component a tb:ApplierComponent ;
+cb:component-onehotencoder_applier_component a tb:ApplierConfiguration ;
     rdfs:label "OneHotEncoder Applier Component" ;
     tb:hasImplementation cb:implementation-onehotencoder_applier ;
     tb:hasLearner cb:component-onehotencoder_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-onehotencoder_component a tb:LearnerComponent ;
+cb:component-onehotencoder_component a tb:LearnerConfiguration ;
     rdfs:label "OneHotEncoder Component" ;
     tb:hasApplier cb:component-onehotencoder_applier_component ;
     tb:hasImplementation cb:implementation-onehotencoder ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-optics_applier_component a tb:ApplierComponent ;
+cb:component-optics_applier_component a tb:ApplierConfiguration ;
     rdfs:label "OPTICS Applier Component" ;
     tb:hasImplementation cb:implementation-optics_applier ;
     tb:hasLearner cb:component-optics_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-optics_component a tb:LearnerComponent ;
+cb:component-optics_component a tb:LearnerConfiguration ;
     rdfs:label "OPTICS Component" ;
     tb:hasApplier cb:component-optics_applier_component ;
     tb:hasImplementation cb:implementation-optics ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-ordinalencoder_applier_component a tb:ApplierComponent ;
+cb:component-ordinalencoder_applier_component a tb:ApplierConfiguration ;
     rdfs:label "OrdinalEncoder Applier Component" ;
     tb:hasImplementation cb:implementation-ordinalencoder_applier ;
     tb:hasLearner cb:component-ordinalencoder_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-ordinalencoder_component a tb:LearnerComponent ;
+cb:component-ordinalencoder_component a tb:LearnerConfiguration ;
     rdfs:label "OrdinalEncoder Component" ;
     tb:hasApplier cb:component-ordinalencoder_applier_component ;
     tb:hasImplementation cb:implementation-ordinalencoder ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-orthogonalmatchingpursuit_applier_component a tb:ApplierComponent ;
+cb:component-orthogonalmatchingpursuit_applier_component a tb:ApplierConfiguration ;
     rdfs:label "OrthogonalMatchingPursuit Applier Component" ;
     tb:hasImplementation cb:implementation-orthogonalmatchingpursuit_applier ;
     tb:hasLearner cb:component-orthogonalmatchingpursuit_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-orthogonalmatchingpursuit_component a tb:LearnerComponent ;
+cb:component-orthogonalmatchingpursuit_component a tb:LearnerConfiguration ;
     rdfs:label "OrthogonalMatchingPursuit Component" ;
     tb:hasApplier cb:component-orthogonalmatchingpursuit_applier_component ;
     tb:hasImplementation cb:implementation-orthogonalmatchingpursuit ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-orthogonalmatchingpursuitcv_applier_component a tb:ApplierComponent ;
+cb:component-orthogonalmatchingpursuitcv_applier_component a tb:ApplierConfiguration ;
     rdfs:label "OrthogonalMatchingPursuitCV Applier Component" ;
     tb:hasImplementation cb:implementation-orthogonalmatchingpursuitcv_applier ;
     tb:hasLearner cb:component-orthogonalmatchingpursuitcv_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-orthogonalmatchingpursuitcv_component a tb:LearnerComponent ;
+cb:component-orthogonalmatchingpursuitcv_component a tb:LearnerConfiguration ;
     rdfs:label "OrthogonalMatchingPursuitCV Component" ;
     tb:hasApplier cb:component-orthogonalmatchingpursuitcv_applier_component ;
     tb:hasImplementation cb:implementation-orthogonalmatchingpursuitcv ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-passiveaggressiveclassifier_applier_component a tb:ApplierComponent ;
+cb:component-passiveaggressiveclassifier_applier_component a tb:ApplierConfiguration ;
     rdfs:label "PassiveAggressiveClassifier Applier Component" ;
     tb:hasImplementation cb:implementation-passiveaggressiveclassifier_applier ;
     tb:hasLearner cb:component-passiveaggressiveclassifier_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-passiveaggressiveclassifier_component a tb:LearnerComponent ;
+cb:component-passiveaggressiveclassifier_component a tb:LearnerConfiguration ;
     rdfs:label "PassiveAggressiveClassifier Component" ;
     tb:hasApplier cb:component-passiveaggressiveclassifier_applier_component ;
     tb:hasImplementation cb:implementation-passiveaggressiveclassifier ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-passiveaggressiveregressor_applier_component a tb:ApplierComponent ;
+cb:component-passiveaggressiveregressor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "PassiveAggressiveRegressor Applier Component" ;
     tb:hasImplementation cb:implementation-passiveaggressiveregressor_applier ;
     tb:hasLearner cb:component-passiveaggressiveregressor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-passiveaggressiveregressor_component a tb:LearnerComponent ;
+cb:component-passiveaggressiveregressor_component a tb:LearnerConfiguration ;
     rdfs:label "PassiveAggressiveRegressor Component" ;
     tb:hasApplier cb:component-passiveaggressiveregressor_applier_component ;
     tb:hasImplementation cb:implementation-passiveaggressiveregressor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-patchextractor_applier_component a tb:ApplierComponent ;
+cb:component-patchextractor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "PatchExtractor Applier Component" ;
     tb:hasImplementation cb:implementation-patchextractor_applier ;
     tb:hasLearner cb:component-patchextractor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-patchextractor_component a tb:LearnerComponent ;
+cb:component-patchextractor_component a tb:LearnerConfiguration ;
     rdfs:label "PatchExtractor Component" ;
     tb:hasApplier cb:component-patchextractor_applier_component ;
     tb:hasImplementation cb:implementation-patchextractor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-pca_applier_component a tb:ApplierComponent ;
+cb:component-pca_applier_component a tb:ApplierConfiguration ;
     rdfs:label "PCA Applier Component" ;
     tb:hasImplementation cb:implementation-pca_applier ;
     tb:hasLearner cb:component-pca_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-pca_component a tb:LearnerComponent ;
+cb:component-pca_component a tb:LearnerConfiguration ;
     rdfs:label "PCA Component" ;
     tb:hasApplier cb:component-pca_applier_component ;
     tb:hasImplementation cb:implementation-pca ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-perceptron_applier_component a tb:ApplierComponent ;
+cb:component-perceptron_applier_component a tb:ApplierConfiguration ;
     rdfs:label "Perceptron Applier Component" ;
     tb:hasImplementation cb:implementation-perceptron_applier ;
     tb:hasLearner cb:component-perceptron_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-perceptron_component a tb:LearnerComponent ;
+cb:component-perceptron_component a tb:LearnerConfiguration ;
     rdfs:label "Perceptron Component" ;
     tb:hasApplier cb:component-perceptron_applier_component ;
     tb:hasImplementation cb:implementation-perceptron ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-plscanonical_applier_component a tb:ApplierComponent ;
+cb:component-plscanonical_applier_component a tb:ApplierConfiguration ;
     rdfs:label "PLSCanonical Applier Component" ;
     tb:hasImplementation cb:implementation-plscanonical_applier ;
     tb:hasLearner cb:component-plscanonical_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-plscanonical_component a tb:LearnerComponent ;
+cb:component-plscanonical_component a tb:LearnerConfiguration ;
     rdfs:label "PLSCanonical Component" ;
     tb:hasApplier cb:component-plscanonical_applier_component ;
     tb:hasImplementation cb:implementation-plscanonical ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-plsregression_applier_component a tb:ApplierComponent ;
+cb:component-plsregression_applier_component a tb:ApplierConfiguration ;
     rdfs:label "PLSRegression Applier Component" ;
     tb:hasImplementation cb:implementation-plsregression_applier ;
     tb:hasLearner cb:component-plsregression_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-plsregression_component a tb:LearnerComponent ;
+cb:component-plsregression_component a tb:LearnerConfiguration ;
     rdfs:label "PLSRegression Component" ;
     tb:hasApplier cb:component-plsregression_applier_component ;
     tb:hasImplementation cb:implementation-plsregression ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-plssvd_applier_component a tb:ApplierComponent ;
+cb:component-plssvd_applier_component a tb:ApplierConfiguration ;
     rdfs:label "PLSSVD Applier Component" ;
     tb:hasImplementation cb:implementation-plssvd_applier ;
     tb:hasLearner cb:component-plssvd_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-plssvd_component a tb:LearnerComponent ;
+cb:component-plssvd_component a tb:LearnerConfiguration ;
     rdfs:label "PLSSVD Component" ;
     tb:hasApplier cb:component-plssvd_applier_component ;
     tb:hasImplementation cb:implementation-plssvd ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-poissonregressor_applier_component a tb:ApplierComponent ;
+cb:component-poissonregressor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "PoissonRegressor Applier Component" ;
     tb:hasImplementation cb:implementation-poissonregressor_applier ;
     tb:hasLearner cb:component-poissonregressor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-poissonregressor_component a tb:LearnerComponent ;
+cb:component-poissonregressor_component a tb:LearnerConfiguration ;
     rdfs:label "PoissonRegressor Component" ;
     tb:hasApplier cb:component-poissonregressor_applier_component ;
     tb:hasImplementation cb:implementation-poissonregressor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-polynomialcountsketch_applier_component a tb:ApplierComponent ;
+cb:component-polynomialcountsketch_applier_component a tb:ApplierConfiguration ;
     rdfs:label "PolynomialCountSketch Applier Component" ;
     tb:hasImplementation cb:implementation-polynomialcountsketch_applier ;
     tb:hasLearner cb:component-polynomialcountsketch_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-polynomialcountsketch_component a tb:LearnerComponent ;
+cb:component-polynomialcountsketch_component a tb:LearnerConfiguration ;
     rdfs:label "PolynomialCountSketch Component" ;
     tb:hasApplier cb:component-polynomialcountsketch_applier_component ;
     tb:hasImplementation cb:implementation-polynomialcountsketch ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-polynomialfeatures_applier_component a tb:ApplierComponent ;
+cb:component-polynomialfeatures_applier_component a tb:ApplierConfiguration ;
     rdfs:label "PolynomialFeatures Applier Component" ;
     tb:hasImplementation cb:implementation-polynomialfeatures_applier ;
     tb:hasLearner cb:component-polynomialfeatures_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-polynomialfeatures_component a tb:LearnerComponent ;
+cb:component-polynomialfeatures_component a tb:LearnerConfiguration ;
     rdfs:label "PolynomialFeatures Component" ;
     tb:hasApplier cb:component-polynomialfeatures_applier_component ;
     tb:hasImplementation cb:implementation-polynomialfeatures ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-powertransformer_applier_component a tb:ApplierComponent ;
+cb:component-powertransformer_applier_component a tb:ApplierConfiguration ;
     rdfs:label "PowerTransformer Applier Component" ;
     tb:hasImplementation cb:implementation-powertransformer_applier ;
     tb:hasLearner cb:component-powertransformer_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-powertransformer_component a tb:LearnerComponent ;
+cb:component-powertransformer_component a tb:LearnerConfiguration ;
     rdfs:label "PowerTransformer Component" ;
     tb:hasApplier cb:component-powertransformer_applier_component ;
     tb:hasImplementation cb:implementation-powertransformer ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-quadraticdiscriminantanalysis_applier_component a tb:ApplierComponent ;
+cb:component-quadraticdiscriminantanalysis_applier_component a tb:ApplierConfiguration ;
     rdfs:label "QuadraticDiscriminantAnalysis Applier Component" ;
     tb:hasImplementation cb:implementation-quadraticdiscriminantanalysis_applier ;
     tb:hasLearner cb:component-quadraticdiscriminantanalysis_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-quadraticdiscriminantanalysis_component a tb:LearnerComponent ;
+cb:component-quadraticdiscriminantanalysis_component a tb:LearnerConfiguration ;
     rdfs:label "QuadraticDiscriminantAnalysis Component" ;
     tb:hasApplier cb:component-quadraticdiscriminantanalysis_applier_component ;
     tb:hasImplementation cb:implementation-quadraticdiscriminantanalysis ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-quantileregressor_applier_component a tb:ApplierComponent ;
+cb:component-quantileregressor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "QuantileRegressor Applier Component" ;
     tb:hasImplementation cb:implementation-quantileregressor_applier ;
     tb:hasLearner cb:component-quantileregressor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-quantileregressor_component a tb:LearnerComponent ;
+cb:component-quantileregressor_component a tb:LearnerConfiguration ;
     rdfs:label "QuantileRegressor Component" ;
     tb:hasApplier cb:component-quantileregressor_applier_component ;
     tb:hasImplementation cb:implementation-quantileregressor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-quantiletransformer_applier_component a tb:ApplierComponent ;
+cb:component-quantiletransformer_applier_component a tb:ApplierConfiguration ;
     rdfs:label "QuantileTransformer Applier Component" ;
     tb:hasImplementation cb:implementation-quantiletransformer_applier ;
     tb:hasLearner cb:component-quantiletransformer_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-quantiletransformer_component a tb:LearnerComponent ;
+cb:component-quantiletransformer_component a tb:LearnerConfiguration ;
     rdfs:label "QuantileTransformer Component" ;
     tb:hasApplier cb:component-quantiletransformer_applier_component ;
     tb:hasImplementation cb:implementation-quantiletransformer ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-radiusneighborsclassifier_applier_component a tb:ApplierComponent ;
+cb:component-radiusneighborsclassifier_applier_component a tb:ApplierConfiguration ;
     rdfs:label "RadiusNeighborsClassifier Applier Component" ;
     tb:hasImplementation cb:implementation-radiusneighborsclassifier_applier ;
     tb:hasLearner cb:component-radiusneighborsclassifier_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-radiusneighborsclassifier_component a tb:LearnerComponent ;
+cb:component-radiusneighborsclassifier_component a tb:LearnerConfiguration ;
     rdfs:label "RadiusNeighborsClassifier Component" ;
     tb:hasApplier cb:component-radiusneighborsclassifier_applier_component ;
     tb:hasImplementation cb:implementation-radiusneighborsclassifier ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-radiusneighborsregressor_applier_component a tb:ApplierComponent ;
+cb:component-radiusneighborsregressor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "RadiusNeighborsRegressor Applier Component" ;
     tb:hasImplementation cb:implementation-radiusneighborsregressor_applier ;
     tb:hasLearner cb:component-radiusneighborsregressor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-radiusneighborsregressor_component a tb:LearnerComponent ;
+cb:component-radiusneighborsregressor_component a tb:LearnerConfiguration ;
     rdfs:label "RadiusNeighborsRegressor Component" ;
     tb:hasApplier cb:component-radiusneighborsregressor_applier_component ;
     tb:hasImplementation cb:implementation-radiusneighborsregressor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-radiusneighborstransformer_applier_component a tb:ApplierComponent ;
+cb:component-radiusneighborstransformer_applier_component a tb:ApplierConfiguration ;
     rdfs:label "RadiusNeighborsTransformer Applier Component" ;
     tb:hasImplementation cb:implementation-radiusneighborstransformer_applier ;
     tb:hasLearner cb:component-radiusneighborstransformer_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-radiusneighborstransformer_component a tb:LearnerComponent ;
+cb:component-radiusneighborstransformer_component a tb:LearnerConfiguration ;
     rdfs:label "RadiusNeighborsTransformer Component" ;
     tb:hasApplier cb:component-radiusneighborstransformer_applier_component ;
     tb:hasImplementation cb:implementation-radiusneighborstransformer ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-randomforestclassifier_applier_component a tb:ApplierComponent ;
+cb:component-randomforestclassifier_applier_component a tb:ApplierConfiguration ;
     rdfs:label "RandomForestClassifier Applier Component" ;
     tb:hasImplementation cb:implementation-randomforestclassifier_applier ;
     tb:hasLearner cb:component-randomforestclassifier_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-randomforestclassifier_component a tb:LearnerComponent ;
+cb:component-randomforestclassifier_component a tb:LearnerConfiguration ;
     rdfs:label "RandomForestClassifier Component" ;
     tb:hasApplier cb:component-randomforestclassifier_applier_component ;
     tb:hasImplementation cb:implementation-randomforestclassifier ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-randomforestregressor_applier_component a tb:ApplierComponent ;
+cb:component-randomforestregressor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "RandomForestRegressor Applier Component" ;
     tb:hasImplementation cb:implementation-randomforestregressor_applier ;
     tb:hasLearner cb:component-randomforestregressor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-randomforestregressor_component a tb:LearnerComponent ;
+cb:component-randomforestregressor_component a tb:LearnerConfiguration ;
     rdfs:label "RandomForestRegressor Component" ;
     tb:hasApplier cb:component-randomforestregressor_applier_component ;
     tb:hasImplementation cb:implementation-randomforestregressor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-randomtreesembedding_applier_component a tb:ApplierComponent ;
+cb:component-randomtreesembedding_applier_component a tb:ApplierConfiguration ;
     rdfs:label "RandomTreesEmbedding Applier Component" ;
     tb:hasImplementation cb:implementation-randomtreesembedding_applier ;
     tb:hasLearner cb:component-randomtreesembedding_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-randomtreesembedding_component a tb:LearnerComponent ;
+cb:component-randomtreesembedding_component a tb:LearnerConfiguration ;
     rdfs:label "RandomTreesEmbedding Component" ;
     tb:hasApplier cb:component-randomtreesembedding_applier_component ;
     tb:hasImplementation cb:implementation-randomtreesembedding ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-ransacregressor_applier_component a tb:ApplierComponent ;
+cb:component-ransacregressor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "RANSACRegressor Applier Component" ;
     tb:hasImplementation cb:implementation-ransacregressor_applier ;
     tb:hasLearner cb:component-ransacregressor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-ransacregressor_component a tb:LearnerComponent ;
+cb:component-ransacregressor_component a tb:LearnerConfiguration ;
     rdfs:label "RANSACRegressor Component" ;
     tb:hasApplier cb:component-ransacregressor_applier_component ;
     tb:hasImplementation cb:implementation-ransacregressor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-rbfsampler_applier_component a tb:ApplierComponent ;
+cb:component-rbfsampler_applier_component a tb:ApplierConfiguration ;
     rdfs:label "RBFSampler Applier Component" ;
     tb:hasImplementation cb:implementation-rbfsampler_applier ;
     tb:hasLearner cb:component-rbfsampler_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-rbfsampler_component a tb:LearnerComponent ;
+cb:component-rbfsampler_component a tb:LearnerConfiguration ;
     rdfs:label "RBFSampler Component" ;
     tb:hasApplier cb:component-rbfsampler_applier_component ;
     tb:hasImplementation cb:implementation-rbfsampler ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-ridge_applier_component a tb:ApplierComponent ;
+cb:component-ridge_applier_component a tb:ApplierConfiguration ;
     rdfs:label "Ridge Applier Component" ;
     tb:hasImplementation cb:implementation-ridge_applier ;
     tb:hasLearner cb:component-ridge_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-ridge_component a tb:LearnerComponent ;
+cb:component-ridge_component a tb:LearnerConfiguration ;
     rdfs:label "Ridge Component" ;
     tb:hasApplier cb:component-ridge_applier_component ;
     tb:hasImplementation cb:implementation-ridge ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-ridgeclassifier_applier_component a tb:ApplierComponent ;
+cb:component-ridgeclassifier_applier_component a tb:ApplierConfiguration ;
     rdfs:label "RidgeClassifier Applier Component" ;
     tb:hasImplementation cb:implementation-ridgeclassifier_applier ;
     tb:hasLearner cb:component-ridgeclassifier_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-ridgeclassifier_component a tb:LearnerComponent ;
+cb:component-ridgeclassifier_component a tb:LearnerConfiguration ;
     rdfs:label "RidgeClassifier Component" ;
     tb:hasApplier cb:component-ridgeclassifier_applier_component ;
     tb:hasImplementation cb:implementation-ridgeclassifier ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-ridgeclassifiercv_applier_component a tb:ApplierComponent ;
+cb:component-ridgeclassifiercv_applier_component a tb:ApplierConfiguration ;
     rdfs:label "RidgeClassifierCV Applier Component" ;
     tb:hasImplementation cb:implementation-ridgeclassifiercv_applier ;
     tb:hasLearner cb:component-ridgeclassifiercv_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-ridgeclassifiercv_component a tb:LearnerComponent ;
+cb:component-ridgeclassifiercv_component a tb:LearnerConfiguration ;
     rdfs:label "RidgeClassifierCV Component" ;
     tb:hasApplier cb:component-ridgeclassifiercv_applier_component ;
     tb:hasImplementation cb:implementation-ridgeclassifiercv ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-ridgecv_applier_component a tb:ApplierComponent ;
+cb:component-ridgecv_applier_component a tb:ApplierConfiguration ;
     rdfs:label "RidgeCV Applier Component" ;
     tb:hasImplementation cb:implementation-ridgecv_applier ;
     tb:hasLearner cb:component-ridgecv_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-ridgecv_component a tb:LearnerComponent ;
+cb:component-ridgecv_component a tb:LearnerConfiguration ;
     rdfs:label "RidgeCV Component" ;
     tb:hasApplier cb:component-ridgecv_applier_component ;
     tb:hasImplementation cb:implementation-ridgecv ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-robustscaler_applier_component a tb:ApplierComponent ;
+cb:component-robustscaler_applier_component a tb:ApplierConfiguration ;
     rdfs:label "RobustScaler Applier Component" ;
     tb:hasImplementation cb:implementation-robustscaler_applier ;
     tb:hasLearner cb:component-robustscaler_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-robustscaler_component a tb:LearnerComponent ;
+cb:component-robustscaler_component a tb:LearnerConfiguration ;
     rdfs:label "RobustScaler Component" ;
     tb:hasApplier cb:component-robustscaler_applier_component ;
     tb:hasImplementation cb:implementation-robustscaler ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-selectfdr_applier_component a tb:ApplierComponent ;
+cb:component-selectfdr_applier_component a tb:ApplierConfiguration ;
     rdfs:label "SelectFdr Applier Component" ;
     tb:hasImplementation cb:implementation-selectfdr_applier ;
     tb:hasLearner cb:component-selectfdr_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-selectfdr_component a tb:LearnerComponent ;
+cb:component-selectfdr_component a tb:LearnerConfiguration ;
     rdfs:label "SelectFdr Component" ;
     tb:hasApplier cb:component-selectfdr_applier_component ;
     tb:hasImplementation cb:implementation-selectfdr ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-selectfpr_applier_component a tb:ApplierComponent ;
+cb:component-selectfpr_applier_component a tb:ApplierConfiguration ;
     rdfs:label "SelectFpr Applier Component" ;
     tb:hasImplementation cb:implementation-selectfpr_applier ;
     tb:hasLearner cb:component-selectfpr_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-selectfpr_component a tb:LearnerComponent ;
+cb:component-selectfpr_component a tb:LearnerConfiguration ;
     rdfs:label "SelectFpr Component" ;
     tb:hasApplier cb:component-selectfpr_applier_component ;
     tb:hasImplementation cb:implementation-selectfpr ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-selectfwe_applier_component a tb:ApplierComponent ;
+cb:component-selectfwe_applier_component a tb:ApplierConfiguration ;
     rdfs:label "SelectFwe Applier Component" ;
     tb:hasImplementation cb:implementation-selectfwe_applier ;
     tb:hasLearner cb:component-selectfwe_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-selectfwe_component a tb:LearnerComponent ;
+cb:component-selectfwe_component a tb:LearnerConfiguration ;
     rdfs:label "SelectFwe Component" ;
     tb:hasApplier cb:component-selectfwe_applier_component ;
     tb:hasImplementation cb:implementation-selectfwe ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-selectkbest_applier_component a tb:ApplierComponent ;
+cb:component-selectkbest_applier_component a tb:ApplierConfiguration ;
     rdfs:label "SelectKBest Applier Component" ;
     tb:hasImplementation cb:implementation-selectkbest_applier ;
     tb:hasLearner cb:component-selectkbest_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-selectkbest_component a tb:LearnerComponent ;
+cb:component-selectkbest_component a tb:LearnerConfiguration ;
     rdfs:label "SelectKBest Component" ;
     tb:hasApplier cb:component-selectkbest_applier_component ;
     tb:hasImplementation cb:implementation-selectkbest ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-selectpercentile_applier_component a tb:ApplierComponent ;
+cb:component-selectpercentile_applier_component a tb:ApplierConfiguration ;
     rdfs:label "SelectPercentile Applier Component" ;
     tb:hasImplementation cb:implementation-selectpercentile_applier ;
     tb:hasLearner cb:component-selectpercentile_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-selectpercentile_component a tb:LearnerComponent ;
+cb:component-selectpercentile_component a tb:LearnerConfiguration ;
     rdfs:label "SelectPercentile Component" ;
     tb:hasApplier cb:component-selectpercentile_applier_component ;
     tb:hasImplementation cb:implementation-selectpercentile ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-selftrainingclassifier_applier_component a tb:ApplierComponent ;
+cb:component-selftrainingclassifier_applier_component a tb:ApplierConfiguration ;
     rdfs:label "SelfTrainingClassifier Applier Component" ;
     tb:hasImplementation cb:implementation-selftrainingclassifier_applier ;
     tb:hasLearner cb:component-selftrainingclassifier_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-selftrainingclassifier_component a tb:LearnerComponent ;
+cb:component-selftrainingclassifier_component a tb:LearnerConfiguration ;
     rdfs:label "SelfTrainingClassifier Component" ;
     tb:hasApplier cb:component-selftrainingclassifier_applier_component ;
     tb:hasImplementation cb:implementation-selftrainingclassifier ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-sgdclassifier_applier_component a tb:ApplierComponent ;
+cb:component-sgdclassifier_applier_component a tb:ApplierConfiguration ;
     rdfs:label "SGDClassifier Applier Component" ;
     tb:hasImplementation cb:implementation-sgdclassifier_applier ;
     tb:hasLearner cb:component-sgdclassifier_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-sgdclassifier_component a tb:LearnerComponent ;
+cb:component-sgdclassifier_component a tb:LearnerConfiguration ;
     rdfs:label "SGDClassifier Component" ;
     tb:hasApplier cb:component-sgdclassifier_applier_component ;
     tb:hasImplementation cb:implementation-sgdclassifier ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-sgdregressor_applier_component a tb:ApplierComponent ;
+cb:component-sgdregressor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "SGDRegressor Applier Component" ;
     tb:hasImplementation cb:implementation-sgdregressor_applier ;
     tb:hasLearner cb:component-sgdregressor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-sgdregressor_component a tb:LearnerComponent ;
+cb:component-sgdregressor_component a tb:LearnerConfiguration ;
     rdfs:label "SGDRegressor Component" ;
     tb:hasApplier cb:component-sgdregressor_applier_component ;
     tb:hasImplementation cb:implementation-sgdregressor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-simpleimputer_applier_component a tb:ApplierComponent ;
+cb:component-simpleimputer_applier_component a tb:ApplierConfiguration ;
     rdfs:label "SimpleImputer Applier Component" ;
     tb:hasImplementation cb:implementation-simpleimputer_applier ;
     tb:hasLearner cb:component-simpleimputer_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-simpleimputer_component a tb:LearnerComponent ;
+cb:component-simpleimputer_component a tb:LearnerConfiguration ;
     rdfs:label "SimpleImputer Component" ;
     tb:hasApplier cb:component-simpleimputer_applier_component ;
     tb:hasImplementation cb:implementation-simpleimputer ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-skewedchi2sampler_applier_component a tb:ApplierComponent ;
+cb:component-skewedchi2sampler_applier_component a tb:ApplierConfiguration ;
     rdfs:label "SkewedChi2Sampler Applier Component" ;
     tb:hasImplementation cb:implementation-skewedchi2sampler_applier ;
     tb:hasLearner cb:component-skewedchi2sampler_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-skewedchi2sampler_component a tb:LearnerComponent ;
+cb:component-skewedchi2sampler_component a tb:LearnerConfiguration ;
     rdfs:label "SkewedChi2Sampler Component" ;
     tb:hasApplier cb:component-skewedchi2sampler_applier_component ;
     tb:hasImplementation cb:implementation-skewedchi2sampler ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-sparsepca_applier_component a tb:ApplierComponent ;
+cb:component-sparsepca_applier_component a tb:ApplierConfiguration ;
     rdfs:label "SparsePCA Applier Component" ;
     tb:hasImplementation cb:implementation-sparsepca_applier ;
     tb:hasLearner cb:component-sparsepca_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-sparsepca_component a tb:LearnerComponent ;
+cb:component-sparsepca_component a tb:LearnerConfiguration ;
     rdfs:label "SparsePCA Component" ;
     tb:hasApplier cb:component-sparsepca_applier_component ;
     tb:hasImplementation cb:implementation-sparsepca ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-sparserandomprojection_applier_component a tb:ApplierComponent ;
+cb:component-sparserandomprojection_applier_component a tb:ApplierConfiguration ;
     rdfs:label "SparseRandomProjection Applier Component" ;
     tb:hasImplementation cb:implementation-sparserandomprojection_applier ;
     tb:hasLearner cb:component-sparserandomprojection_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-sparserandomprojection_component a tb:LearnerComponent ;
+cb:component-sparserandomprojection_component a tb:LearnerConfiguration ;
     rdfs:label "SparseRandomProjection Component" ;
     tb:hasApplier cb:component-sparserandomprojection_applier_component ;
     tb:hasImplementation cb:implementation-sparserandomprojection ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-spectralclustering_applier_component a tb:ApplierComponent ;
+cb:component-spectralclustering_applier_component a tb:ApplierConfiguration ;
     rdfs:label "SpectralClustering Applier Component" ;
     tb:hasImplementation cb:implementation-spectralclustering_applier ;
     tb:hasLearner cb:component-spectralclustering_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-spectralclustering_component a tb:LearnerComponent ;
+cb:component-spectralclustering_component a tb:LearnerConfiguration ;
     rdfs:label "SpectralClustering Component" ;
     tb:hasApplier cb:component-spectralclustering_applier_component ;
     tb:hasImplementation cb:implementation-spectralclustering ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-splinetransformer_applier_component a tb:ApplierComponent ;
+cb:component-splinetransformer_applier_component a tb:ApplierConfiguration ;
     rdfs:label "SplineTransformer Applier Component" ;
     tb:hasImplementation cb:implementation-splinetransformer_applier ;
     tb:hasLearner cb:component-splinetransformer_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-splinetransformer_component a tb:LearnerComponent ;
+cb:component-splinetransformer_component a tb:LearnerConfiguration ;
     rdfs:label "SplineTransformer Component" ;
     tb:hasApplier cb:component-splinetransformer_applier_component ;
     tb:hasImplementation cb:implementation-splinetransformer ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-standardscaler_applier_component a tb:ApplierComponent ;
+cb:component-standardscaler_applier_component a tb:ApplierConfiguration ;
     rdfs:label "StandardScaler Applier Component" ;
     tb:hasImplementation cb:implementation-standardscaler_applier ;
     tb:hasLearner cb:component-standardscaler_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-standardscaler_component a tb:LearnerComponent ;
+cb:component-standardscaler_component a tb:LearnerConfiguration ;
     rdfs:label "StandardScaler Component" ;
     tb:hasApplier cb:component-standardscaler_applier_component ;
     tb:hasImplementation cb:implementation-standardscaler ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-svc_applier_component a tb:ApplierComponent ;
+cb:component-svc_applier_component a tb:ApplierConfiguration ;
     rdfs:label "SVC Applier Component" ;
     tb:hasImplementation cb:implementation-svc_applier ;
     tb:hasLearner cb:component-svc_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-svc_component a tb:LearnerComponent ;
+cb:component-svc_component a tb:LearnerConfiguration ;
     rdfs:label "SVC Component" ;
     tb:hasApplier cb:component-svc_applier_component ;
     tb:hasImplementation cb:implementation-svc ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-svr_applier_component a tb:ApplierComponent ;
+cb:component-svr_applier_component a tb:ApplierConfiguration ;
     rdfs:label "SVR Applier Component" ;
     tb:hasImplementation cb:implementation-svr_applier ;
     tb:hasLearner cb:component-svr_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-svr_component a tb:LearnerComponent ;
+cb:component-svr_component a tb:LearnerConfiguration ;
     rdfs:label "SVR Component" ;
     tb:hasApplier cb:component-svr_applier_component ;
     tb:hasImplementation cb:implementation-svr ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-targetencoder_applier_component a tb:ApplierComponent ;
+cb:component-targetencoder_applier_component a tb:ApplierConfiguration ;
     rdfs:label "TargetEncoder Applier Component" ;
     tb:hasImplementation cb:implementation-targetencoder_applier ;
     tb:hasLearner cb:component-targetencoder_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-targetencoder_component a tb:LearnerComponent ;
+cb:component-targetencoder_component a tb:LearnerConfiguration ;
     rdfs:label "TargetEncoder Component" ;
     tb:hasApplier cb:component-targetencoder_applier_component ;
     tb:hasImplementation cb:implementation-targetencoder ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-tfidftransformer_applier_component a tb:ApplierComponent ;
+cb:component-tfidftransformer_applier_component a tb:ApplierConfiguration ;
     rdfs:label "TfidfTransformer Applier Component" ;
     tb:hasImplementation cb:implementation-tfidftransformer_applier ;
     tb:hasLearner cb:component-tfidftransformer_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-tfidftransformer_component a tb:LearnerComponent ;
+cb:component-tfidftransformer_component a tb:LearnerConfiguration ;
     rdfs:label "TfidfTransformer Component" ;
     tb:hasApplier cb:component-tfidftransformer_applier_component ;
     tb:hasImplementation cb:implementation-tfidftransformer ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-theilsenregressor_applier_component a tb:ApplierComponent ;
+cb:component-theilsenregressor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "TheilSenRegressor Applier Component" ;
     tb:hasImplementation cb:implementation-theilsenregressor_applier ;
     tb:hasLearner cb:component-theilsenregressor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-theilsenregressor_component a tb:LearnerComponent ;
+cb:component-theilsenregressor_component a tb:LearnerConfiguration ;
     rdfs:label "TheilSenRegressor Component" ;
     tb:hasApplier cb:component-theilsenregressor_applier_component ;
     tb:hasImplementation cb:implementation-theilsenregressor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-transformedtargetregressor_applier_component a tb:ApplierComponent ;
+cb:component-transformedtargetregressor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "TransformedTargetRegressor Applier Component" ;
     tb:hasImplementation cb:implementation-transformedtargetregressor_applier ;
     tb:hasLearner cb:component-transformedtargetregressor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-transformedtargetregressor_component a tb:LearnerComponent ;
+cb:component-transformedtargetregressor_component a tb:LearnerConfiguration ;
     rdfs:label "TransformedTargetRegressor Component" ;
     tb:hasApplier cb:component-transformedtargetregressor_applier_component ;
     tb:hasImplementation cb:implementation-transformedtargetregressor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-truncatedsvd_applier_component a tb:ApplierComponent ;
+cb:component-truncatedsvd_applier_component a tb:ApplierConfiguration ;
     rdfs:label "TruncatedSVD Applier Component" ;
     tb:hasImplementation cb:implementation-truncatedsvd_applier ;
     tb:hasLearner cb:component-truncatedsvd_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-truncatedsvd_component a tb:LearnerComponent ;
+cb:component-truncatedsvd_component a tb:LearnerConfiguration ;
     rdfs:label "TruncatedSVD Component" ;
     tb:hasApplier cb:component-truncatedsvd_applier_component ;
     tb:hasImplementation cb:implementation-truncatedsvd ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-tsne_applier_component a tb:ApplierComponent ;
+cb:component-tsne_applier_component a tb:ApplierConfiguration ;
     rdfs:label "TSNE Applier Component" ;
     tb:hasImplementation cb:implementation-tsne_applier ;
     tb:hasLearner cb:component-tsne_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-tsne_component a tb:LearnerComponent ;
+cb:component-tsne_component a tb:LearnerConfiguration ;
     rdfs:label "TSNE Component" ;
     tb:hasApplier cb:component-tsne_applier_component ;
     tb:hasImplementation cb:implementation-tsne ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-tweedieregressor_applier_component a tb:ApplierComponent ;
+cb:component-tweedieregressor_applier_component a tb:ApplierConfiguration ;
     rdfs:label "TweedieRegressor Applier Component" ;
     tb:hasImplementation cb:implementation-tweedieregressor_applier ;
     tb:hasLearner cb:component-tweedieregressor_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-tweedieregressor_component a tb:LearnerComponent ;
+cb:component-tweedieregressor_component a tb:LearnerConfiguration ;
     rdfs:label "TweedieRegressor Component" ;
     tb:hasApplier cb:component-tweedieregressor_applier_component ;
     tb:hasImplementation cb:implementation-tweedieregressor ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-variancethreshold_applier_component a tb:ApplierComponent ;
+cb:component-variancethreshold_applier_component a tb:ApplierConfiguration ;
     rdfs:label "VarianceThreshold Applier Component" ;
     tb:hasImplementation cb:implementation-variancethreshold_applier ;
     tb:hasLearner cb:component-variancethreshold_component ;
     tb:hasTransformation [ rdf:rest () ] .
 
-cb:component-variancethreshold_component a tb:LearnerComponent ;
+cb:component-variancethreshold_component a tb:LearnerConfiguration ;
     rdfs:label "VarianceThreshold Component" ;
     tb:hasApplier cb:component-variancethreshold_applier_component ;
     tb:hasImplementation cb:implementation-variancethreshold ;

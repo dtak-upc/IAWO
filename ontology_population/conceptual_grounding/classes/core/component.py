@@ -31,14 +31,14 @@ class Component:
         self.exposed_parameters = exposed_parameters if exposed_parameters is not None else []
         self.rules = rules if rules else []
         self.component_type = {
-            tb.LearnerImplementation: tb.LearnerComponent,
-            tb.ApplierImplementation: tb.ApplierComponent,
-            tb.VisualizerImplementation: tb.VisualizerComponent,
-            tb.Implementation: tb.Component,
+            tb.LearnerImplementation: tb.LearnerConfiguration,
+            tb.ApplierImplementation: tb.ApplierConfiguration,
+            tb.VisualizerImplementation: tb.VisualizerConfiguration,
+            tb.Implementation: tb.Configuration,
         }[self.implementation.implementation_type]
         self.counterpart = counterpart
         if self.counterpart is not None:
-            assert self.component_type in {tb.LearnerComponent, tb.ApplierComponent, tb.VisualizerComponent}
+            assert self.component_type in {tb.LearnerConfiguration, tb.ApplierConfiguration, tb.VisualizerConfiguration}
             if isinstance(self.counterpart, list):
                 for c in self.counterpart:
                     if c.counterpart is None:
@@ -112,6 +112,6 @@ class Component:
             result = g.query(counterpart_query).bindings
             assert len(result) == 1
             self_node = result[0][Variable('self')]
-            relationship = tb.hasApplier if self.component_type == tb.LearnerComponent else tb.hasLearner
+            relationship = tb.hasApplier if self.component_type == tb.LearnerConfiguration else tb.hasLearner
             counterpart_node = result[0][Variable('counterpart')]
             g.add((self_node, relationship, counterpart_node))
