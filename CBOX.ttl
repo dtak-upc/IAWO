@@ -1,10 +1,10 @@
-@prefix cb: <https://w3id.org/iawo//cbox#> .
+@prefix cb: <https://w3id.org/iawo/cbox#> .
 @prefix dmop: <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix sh: <http://www.w3.org/ns/shacl#> .
-@prefix tb: <https://w3id.org/iawo//tbox#> .
+@prefix tb: <https://w3id.org/iawo/tbox#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 dmop:TensorDataset a tb:Dataset .
