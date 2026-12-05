@@ -1,9 +1,9 @@
 from rdflib import Namespace, Graph
 
 dmop = Namespace('http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#')
-tb = Namespace('https://dtak.upc.edu/IAWO/tbox#')
-cb = Namespace('https://dtak.upc.edu/IAWO/cbox#')
-ab = Namespace('https://dtak.upc.edu/IAWO/abox#')
+tb = Namespace('https://w3id.org/iawo//tbox#')
+cb = Namespace('https://w3id.org/iawo//cbox#')
+ab = Namespace('https://w3id.org/iawo//abox#')
 dolce = Namespace('http://ontologydesignpatterns.org/ont/dul/DUL.owl#')
 sh = Namespace('http://www.w3.org/ns/shacl#')
 

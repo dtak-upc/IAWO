@@ -1,16 +1,30 @@
+
+@prefix cb: <https://w3id.org/iawo//cbox#> .
+@prefix dmop: <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix tb: <https://w3id.org/iawo//tbox#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+
 #############################
 # Boolean Property Shapes
 #############################
 
 cb:noMissingValuesPropertyShape
     a sh:PropertyShape ;
-    sh:path dmop:containsNulls ;
-    sh:hasValue false ;
+    sh:targetClass tb:containsNulls;
+    sh:path tb:hasMetricValue ;
+    sh:hasValue false;
     sh:datatype xsd:boolean .
+    
 
 cb:isGaussianDistributed
     a sh:PropertyShape ;
-    sh:path dmop:isGaussian ;
+    sh:targetClass cb:isGaussian ;
+    sh:path tb:hasMetricValue ;
     sh:hasValue true ;
     sh:datatype xsd:boolean .
 
@@ -20,42 +34,49 @@ cb:isGaussianDistributed
 
 cb:isNumericDatatypePropertyShape
     a sh:PropertyShape ;
-    sh:path dmop:hasDataPrimitiveTypeColumn ;
+    sh:targetClass cb:hasDataPrimitiveTypeColumn ;
+    sh:path tb:hasMetricValue ;
     sh:minCount 1 ;
-    sh:in ( dmop:Float dmop:Integer dmop:Binary dmop:Numeric) .
+    sh:in ( cb:Float cb:Integer cb:Binary cb:Numeric) .
 
 cb:isIntegerDatatypePropertyShape
     a sh:PropertyShape ;
-    sh:path dmop:hasDataPrimitiveTypeColumn ;
+    sh:targetClass cb:hasDataPrimitiveTypeColumn ;
+    sh:path tb:hasMetricValue ;
     sh:minCount 1 ;
-    sh:in (dmop:Integer dmop:Binary) .
+    sh:in (cb:Integer cb:Binary) .
 
 cb:isBinaryDatatypePropertyShape
     a sh:PropertyShape ;
-    sh:path dmop:hasDataPrimitiveTypeColumn ;
-    sh:hasValue dmop:Binary .
+    sh:targetClass cb:hasDataPrimitiveTypeColumn ;
+    sh:path tb:hasMetricValue ;
+    sh:hasValue cb:Binary .
 
 cb:isStringDatatypePropertyShape
     a sh:PropertyShape ;
-    sh:path dmop:hasDataPrimitiveTypeColumn ;
-    sh:hasValue dmop:String .
+    sh:targetClass cb:hasDataPrimitiveTypeColumn ;
+    sh:path tb:hasMetricValue ;
+    sh:hasValue cb:String .
 
 cb:isCategoricalOrNumericPropertyShape
     a sh:PropertyShape ;
-    sh:path dmop:hasDataPrimitiveTypeColumn ;
+    sh:targetClass cb:hasDataPrimitiveTypeColumn ;
+    sh:path tb:hasMetricValue ;
     sh:minCount 1 ;
-    sh:in ( dmop:Float dmop:Integer dmop:Categorical dmop:Binary dmop:CategoricalOrNumeric dmop:Numeric) .
+    sh:in ( cb:Float cb:Integer cb:Categorical cb:Binary cb:CategoricalOrNumeric cb:Numeric) .
 
 cb:isCategoricalPropertyShape
     a sh:PropertyShape ;
-    sh:path dmop:hasDataPrimitiveTypeColumn ;
-    sh:hasValue dmop:Categorical .
+    sh:targetClass cb:hasDataPrimitiveTypeColumn ;
+    sh:path tb:hasMetricValue ;
+    sh:hasValue cb:Categorical .
 
 cb:isContinuousPropertyShape
     a sh:PropertyShape ;
-    sh:path dmop:hasDataPrimitiveTypeColumn ;
+    sh:targetClass cb:hasDataPrimitiveTypeColumn ;
+    sh:path tb:hasMetricValue ;
     sh:minCount 1 ;
-    sh:in ( dmop:Float dmop:Integer dmop:Binary dmop:Numeric) .
+    sh:in ( cb:Float cb:Integer cb:Binary cb:Numeric) .
 
 #############################
 # Non-Boolean Property Shapes
@@ -63,45 +84,44 @@ cb:isContinuousPropertyShape
 
 cb:minZeroPropertyShape
     a sh:PropertyShape ;
-    sh:path dmop:minValue ;
+    sh:targetClass cb:minValue ;
+    sh:path tb:hasMetricValue ;
     sh:minCount 1 ;
     sh:minInclusive 0 .
 
 cb:maxOnePropertyShape
     a sh:PropertyShape ;
-    sh:path dmop:maxValue ;
+    sh:targetClass cb:maxValue ;
+    sh:path tb:hasMetricValue ;
     sh:minCount 1 ;
     sh:maxInclusive 1 .
 
 cb:minTwoClustersPropertyShape
     a sh:PropertyShape ;
     sh:minCount 1 ;
-    sh:path dmop:numberOfDistinctValues ;
+    sh:targetClass cb:numberOfDistinctValues ;
+    sh:path tb:hasMetricValue ;
     sh:minInclusive 2 .
 
 cb:isScaledPropertyShape
     a sh:PropertyShape ;
-    sh:path dmop:isScaled ;
+    sh:targetClass cb:isScaled ;
+    sh:path tb:hasMetricValue ;
     sh:hasValue true .
-
-
-cb:StandardizedPropertyShape
-    a sh:PropertyShape ;
-    sh:path dmop:isStandardized ;
-    sh:hasValue true ;
-    sh:datatype xsd:boolean .
 
 ### Dataset shape properties
 
 cb:minOneComponentPropertyShape
     a sh:PropertyShape ;
-    sh:path dmop:numberOfColumns ;
+    sh:targetClass cb:numberOfColumns ;
+    sh:path tb:hasMetricValue ;
     sh:minCount 1 ;
     sh:minInclusive 1 .
 
 cb:exactlyOneColumnPropertyShape
     a sh:PropertyShape ;
-    sh:path dmop:numberOfColumns ;
+    sh:targetClass cb:numberOfColumns ;
+    sh:path tb:hasMetricValue ;
     sh:minCount 1 ;
     sh:minInclusive 1 ;
     sh:maxInclusive 1 .
@@ -109,39 +129,42 @@ cb:exactlyOneColumnPropertyShape
 cb:isTabularDatasetShape
     a sh:PropertyShape ;
     sh:path rdf:type;
-    sh:hasValue dmop:TabularDataset .
+    sh:hasValue cb:TabularDataset .
 
 cb:isDictShape
     a sh:PropertyShape ;
     sh:path rdf:type;
-    sh:hasValue dmop:Dict .
+    sh:hasValue cb:Dict .
 
 cb:isArrayShape a sh:PropertyShape ;
-    sh:hasValue dmop:TabularDataset ;
-    sh:path rdf:type .
+    sh:path cb:Array ;
+    sh:targetClass rdf:type .
 
 
 cb:isTextDocumentShape
     a sh:PropertyShape ;
     sh:path rdf:type;
-    sh:hasValue dmop:TextDocument .
+    sh:hasValue cb:TextDocument .
 
 cb:hasReducedDimensionality
-    sh:path dmop:dimension;
+    sh:path cb:dimension;
     sh:minCount 1 ;
     a sh:PropertyShape .
 
 cb:hasIncreasedDimensionality
-    sh:path dmop:dimension;
+    sh:targetClass cb:dimension;
+    sh:path tb:hasMetricValue ;
     sh:minCount 1 ;
     a sh:PropertyShape .
 
 cb:isTestDatasetShape a sh:PropertyShape ;
     sh:datatype xsd:boolean ;
+    sh:path tb:hasMetricValue ;
     sh:hasValue true ;
-    sh:path dmop:isTestDataset .
+    sh:targetClass cb:isTestDataset .
 
 cb:isTrainDatasetShape a sh:PropertyShape ;
     sh:datatype xsd:boolean ;
+    sh:path tb:hasMetricValue ;
     sh:hasValue true ;
-    sh:path dmop:isTrainDataset .
+    sh:targetClass cb:isTrainDataset .
